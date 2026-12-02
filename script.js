@@ -323,6 +323,34 @@ function setupHero(hero, reducedMotion) {
     scheduleRotation();
   }
 
+  let swipeStart = null;
+  hero.addEventListener("touchstart", (event) => {
+    swipeStart = event.touches.length === 1 ? event.touches[0] : null;
+  }, { passive: true });
+
+  hero.addEventListener("touchcancel", () => {
+    swipeStart = null;
+  });
+
+  hero.addEventListener("touchend", (event) => {
+    const start = swipeStart;
+    swipeStart = null;
+    if (!start || event.touches.length !== 0) return;
+    const end = Array.from(event.changedTouches).find(
+      (touch) => touch.identifier === start.identifier,
+    );
+    if (!end) return;
+
+    const dx = end.clientX - start.clientX;
+    const dy = end.clientY - start.clientY;
+    if (Math.abs(dx) < 45 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+
+    if (event.cancelable) event.preventDefault();
+    const current = selection?.index ?? active;
+    const direction = dx < 0 ? 1 : -1;
+    selectSlide((current + direction + dots.length) % dots.length, true);
+  }, { passive: false });
+
   dots.forEach((dot, index) =>
     dot.addEventListener("click", () => selectSlide(index, true)),
   );
