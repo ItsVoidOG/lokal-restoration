@@ -1,0 +1,488 @@
+{
+  "notes": "Stock imagery is illustrative. It does not depict verified Lokal jobs, personnel or endorsements. Download URLs identify source media; site pages use optimized local derivatives.",
+  "brand": {
+    "files": [
+      "assets/lokal-logo.svg",
+      "assets/lokal-logo-inverse.svg",
+      "assets/icon.svg",
+      "assets/social-card.jpg"
+    ],
+    "source": "Lokal Restoration V14 brand assets",
+    "license": "Client-supplied project branding. Obtain owner approval before public use."
+  },
+  "fonts": [
+    {
+      "files": [
+        "assets/fonts/barlow-condensed-800.woff2",
+        "assets/fonts/Barlow-Condensed-OFL.txt"
+      ],
+      "source": "https://github.com/google/fonts/tree/main/ofl/barlowcondensed",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "files": [
+        "assets/fonts/manrope-variable.woff2",
+        "assets/fonts/Manrope-OFL.txt"
+      ],
+      "source": "https://github.com/google/fonts/tree/main/ofl/manrope",
+      "license": "SIL Open Font License 1.1"
+    }
+  ],
+  "media": {
+    "about": {
+      "url": "https://images.pexels.com/photos/36777988/pexels-photo-36777988.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/about.webp",
+      "source": "https://www.pexels.com/photo/modern-suburban-home-with-white-garage-36777988/",
+      "alt": "Modern suburban home with a white garage",
+      "page": "about/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/about-640.webp",
+        "assets/media/about-hero-780.webp"
+      ]
+    },
+    "about-hero": {
+      "url": "https://images.pexels.com/photos/33404981/pexels-photo-33404981.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/about-hero.webp",
+      "source": "https://www.pexels.com/photo/roof-repair-and-construction-in-fort-worth-33404981/",
+      "alt": "Roofing crew working on a residential brick house in Texas",
+      "page": "about/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/about-hero-780.webp"
+      ]
+    },
+    "construction": {
+      "url": "https://images.pexels.com/photos/33404353/pexels-photo-33404353.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/construction.webp",
+      "source": "https://www.pexels.com/photo/wooden-house-framing-under-construction-in-texas-33404353/",
+      "alt": "Wood framing at a residential construction site in Texas",
+      "page": "index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/construction-640.webp",
+        "assets/media/construction-overview-640.webp"
+      ]
+    },
+    "construction-overview": {
+      "url": "https://images.pexels.com/photos/37733180/pexels-photo-37733180.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/construction-overview.webp",
+      "source": "https://www.pexels.com/photo/construction-site-with-workers-and-wooden-framework-37733180/",
+      "alt": "Wood formwork and steel reinforcement at a construction site",
+      "page": "services/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/construction-overview-640.webp"
+      ]
+    },
+    "contact-hero": {
+      "url": "https://images.pexels.com/photos/8961619/pexels-photo-8961619.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/contact-hero.webp",
+      "source": "https://www.pexels.com/photo/construction-workers-wearing-protective-gears-near-wooden-plants-8961619/",
+      "alt": "Construction professionals discussing project plans outdoors",
+      "page": "contact/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/contact-hero-780.webp"
+      ]
+    },
+    "drainage": {
+      "url": "https://images.pexels.com/photos/20113440/pexels-photo-20113440.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/drainage.webp",
+      "source": "https://www.pexels.com/photo/water-drops-in-gutter-20113440/",
+      "alt": "Water dripping from the end of a gutter",
+      "page": "services/gutters/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/drainage-640.webp"
+      ]
+    },
+    "drone-one": {
+      "url": "https://videos.pexels.com/video-files/4198812/4198812-uhd_3840_2160_24fps.mp4",
+      "file": "assets/media/drone-one.mp4",
+      "source": "https://www.pexels.com/video/4198812/",
+      "page": "index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Up to 10 seconds at 1280 px wide, 24 fps, H.264/MP4, silent and fast-start"
+    },
+    "exterior-hero": {
+      "url": "https://images.pexels.com/photos/4469163/pexels-photo-4469163.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/exterior-hero.webp",
+      "source": "https://www.pexels.com/photo/residential-house-4469163/",
+      "alt": "Brick family home with a landscaped yard",
+      "page": "services/exteriors/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/exterior-hero-780.webp"
+      ]
+    },
+    "exterior-overview": {
+      "url": "https://images.pexels.com/photos/4469168/pexels-photo-4469168.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/exterior-overview.webp",
+      "source": "https://www.pexels.com/photo/american-style-suburb-bungalow-with-small-yard-4469168/",
+      "alt": "Brick suburban house with garage and landscaping",
+      "page": "services/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/exterior-overview-640.webp"
+      ]
+    },
+    "exteriors": {
+      "url": "https://images.pexels.com/photos/5587932/pexels-photo-5587932.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/exteriors.webp",
+      "source": "https://www.pexels.com/photo/facade-of-a-house-5587932/",
+      "alt": "Traditional American house exterior",
+      "page": "index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/exteriors-640.webp"
+      ]
+    },
+    "fence-hero": {
+      "url": "https://images.pexels.com/photos/5147600/pexels-photo-5147600.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/fence-hero.webp",
+      "source": "https://www.pexels.com/photo/a-countryside-home-with-wooden-fence-5147600/",
+      "alt": "Missouri home with a wooden fence and landscaped yard",
+      "page": "services/fencing/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/fence-hero-780.webp"
+      ]
+    },
+    "fence-overview": {
+      "url": "https://images.pexels.com/photos/36777949/pexels-photo-36777949.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/fence-overview.webp",
+      "source": "https://www.pexels.com/photo/modern-suburban-house-with-spacious-backyard-36777949/",
+      "alt": "Fenced backyard behind a suburban house",
+      "page": "services/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/fence-overview-640.webp"
+      ]
+    },
+    "fence-texture": {
+      "url": "https://images.pexels.com/photos/35182397/pexels-photo-35182397.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/fence-texture.webp",
+      "source": "https://www.pexels.com/photo/close-up-view-of-a-wooden-fence-in-nature-35182397/",
+      "alt": "Detail of wooden fence boards",
+      "page": "services/fencing/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/fence-texture-640.webp"
+      ]
+    },
+    "fencing": {
+      "url": "https://images.pexels.com/photos/11903184/pexels-photo-11903184.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/fencing.webp",
+      "source": "https://www.pexels.com/photo/wooden-shed-on-a-backyard-11903184/",
+      "alt": "Backyard with a wooden fence and lawn",
+      "page": "index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/fencing-640.webp"
+      ]
+    },
+    "finished": {
+      "url": "https://images.pexels.com/photos/5661021/pexels-photo-5661021.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/finished.webp",
+      "source": "https://www.pexels.com/photo/a-beautiful-white-house-5661021/",
+      "alt": "Finished house exterior with porch",
+      "page": "services/exteriors/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/finished-640.webp"
+      ]
+    },
+    "frame-team": {
+      "url": "https://images.pexels.com/photos/8961526/pexels-photo-8961526.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/frame-team.webp",
+      "source": "https://www.pexels.com/photo/people-doing-work-in-the-construction-site-8961526/",
+      "alt": "Worker cutting a board beside a framed house",
+      "page": "services/construction/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/frame-team-640.webp"
+      ]
+    },
+    "framing": {
+      "url": "https://images.pexels.com/photos/32992819/pexels-photo-32992819.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/framing.webp",
+      "source": "https://www.pexels.com/photo/wooden-house-framing-in-elk-grove-construction-site-32992819/",
+      "alt": "New residential house framing",
+      "page": "services/construction/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/framing-780.webp"
+      ]
+    },
+    "gutter-care": {
+      "url": "https://images.unsplash.com/photo-1634853982486-c06f0e17940f?auto=format&fit=crop&w=1800&q=85",
+      "file": "assets/media/gutter-care.webp",
+      "source": "https://unsplash.com/photos/a-close-up-of-a-rain-gutter-on-a-roof-ZzZouwiQWV0",
+      "alt": "Close view of a residential roof and rain gutter",
+      "page": "services/gutters/index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/gutter-care-780.webp"
+      ]
+    },
+    "gutter-install": {
+      "url": "https://images.pexels.com/photos/34006744/pexels-photo-34006744.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/gutter-install.webp",
+      "source": "https://www.pexels.com/photo/construction-worker-installing-building-gutter-outdoors-34006744/",
+      "alt": "Worker fitting guttering under the edge of a roof",
+      "page": "index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/gutter-install-640.webp"
+      ]
+    },
+    "gutters": {
+      "url": "https://images.pexels.com/photos/25907259/pexels-photo-25907259.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/gutters.webp",
+      "source": "https://www.pexels.com/photo/rain-gutter-on-a-wall-25907259/",
+      "alt": "Downspout mounted on red siding",
+      "page": "services/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/gutters-640.webp"
+      ]
+    },
+    "hero": {
+      "url": "https://videos.pexels.com/video-files/4198812/4198812-uhd_3840_2160_24fps.mp4",
+      "file": "assets/media/hero.webp",
+      "source": "https://www.pexels.com/video/4198812/",
+      "page": "index.html",
+      "alt": "Illustrative frame from the drone-one hero footage",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "derived_from": "drone-one",
+      "transforms": "First decoded frame exported as WebP",
+      "variants": [
+        "assets/media/hero-780.webp"
+      ]
+    },
+    "hero-construction-poster": {
+      "url": "https://videos.pexels.com/video-files/17506765/17506765-uhd_3840_2160_24fps.mp4",
+      "file": "assets/media/hero-construction-poster.webp",
+      "source": "https://www.pexels.com/video/an-aerial-view-of-a-house-being-built-17506765/",
+      "page": "index.html",
+      "alt": "Illustrative frame from the construction hero footage",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "derived_from": "hero-construction-video",
+      "transforms": "First decoded frame exported as WebP"
+    },
+    "hero-construction-video": {
+      "url": "https://videos.pexels.com/video-files/17506765/17506765-uhd_3840_2160_24fps.mp4",
+      "file": "assets/media/hero-construction-video.mp4",
+      "source": "https://www.pexels.com/video/an-aerial-view-of-a-house-being-built-17506765/",
+      "page": "index.html",
+      "alt": "Aerial view of residential wood framing",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Up to 10 seconds at 1280 px wide, 24 fps, H.264/MP4, silent and fast-start"
+    },
+    "hero-exteriors-poster": {
+      "url": "https://videos.pexels.com/video-files/17170560/17170560-hd_1920_1080_30fps.mp4",
+      "file": "assets/media/hero-exteriors-poster.webp",
+      "source": "https://www.pexels.com/video/drone-house-in-the-suburbs-17170560/",
+      "page": "index.html",
+      "alt": "Illustrative frame from the exteriors hero footage",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "derived_from": "hero-exteriors-video",
+      "transforms": "First decoded frame exported as WebP"
+    },
+    "hero-exteriors-video": {
+      "url": "https://videos.pexels.com/video-files/17170560/17170560-hd_1920_1080_30fps.mp4",
+      "file": "assets/media/hero-exteriors-video.mp4",
+      "source": "https://www.pexels.com/video/drone-house-in-the-suburbs-17170560/",
+      "page": "index.html",
+      "alt": "Aerial view of a suburban house exterior",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Up to 10 seconds at 1280 px wide, 24 fps, H.264/MP4, silent and fast-start"
+    },
+    "hero-fencing-poster": {
+      "url": "https://videos.pexels.com/video-files/34551328/14639705_3840_2160_24fps.mp4",
+      "file": "assets/media/hero-fencing-poster.webp",
+      "source": "https://www.pexels.com/video/serene-backyard-with-sunlit-foliage-and-fence-34551328/",
+      "page": "index.html",
+      "alt": "Illustrative frame from the fencing hero footage",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "derived_from": "hero-fencing-video",
+      "transforms": "First decoded frame exported as WebP"
+    },
+    "hero-fencing-video": {
+      "url": "https://videos.pexels.com/video-files/34551328/14639705_3840_2160_24fps.mp4",
+      "file": "assets/media/hero-fencing-video.mp4",
+      "source": "https://www.pexels.com/video/serene-backyard-with-sunlit-foliage-and-fence-34551328/",
+      "page": "index.html",
+      "alt": "Sunlit backyard with wooden fencing",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Up to 10 seconds at 1280 px wide, 24 fps, H.264/MP4, silent and fast-start"
+    },
+    "hero-gutters-poster": {
+      "url": "https://videos.pexels.com/video-files/3999403/3999403-hd_1920_1080_24fps.mp4",
+      "file": "assets/media/hero-gutters-poster.webp",
+      "source": "https://www.pexels.com/video/rain-water-from-the-roof-drained-through-a-downspout-3999403/",
+      "page": "index.html",
+      "alt": "Illustrative frame from the gutters hero footage",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "derived_from": "hero-gutters-video",
+      "transforms": "First decoded frame exported as WebP"
+    },
+    "hero-gutters-video": {
+      "url": "https://videos.pexels.com/video-files/3999403/3999403-hd_1920_1080_24fps.mp4",
+      "file": "assets/media/hero-gutters-video.mp4",
+      "source": "https://www.pexels.com/video/rain-water-from-the-roof-drained-through-a-downspout-3999403/",
+      "page": "index.html",
+      "alt": "Rainwater flowing from a residential gutter and downspout",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Up to 10 seconds at 1280 px wide, 24 fps, H.264/MP4, silent and fast-start"
+    },
+    "home": {
+      "url": "https://images.pexels.com/photos/3935333/pexels-photo-3935333.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/home.webp",
+      "source": "https://www.pexels.com/photo/white-and-brown-wooden-house-near-bare-trees-under-white-sky-3935333/",
+      "alt": "Suburban home with manicured lawn and gabled roof",
+      "page": "index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/home-640.webp"
+      ]
+    },
+    "roof-detail": {
+      "url": "https://images.pexels.com/photos/38781381/pexels-photo-38781381.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/roof-detail.webp",
+      "source": "https://www.pexels.com/photo/construction-worker-laying-asphalt-shingles-38781381/",
+      "alt": "Roofer working along a shingle course",
+      "page": "index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP"
+    },
+    "roof-feature": {
+      "url": "https://videos.pexels.com/video-files/2675565/2675565-uhd_4096_2160_24fps.mp4",
+      "file": "assets/media/roof-feature.webp",
+      "source": "https://www.pexels.com/video/a-hard-working-man-2675565/",
+      "alt": "Roofer working on a residential roof",
+      "page": "index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "derived_from": "roof-motion",
+      "transforms": "First decoded frame exported as WebP",
+      "variants": [
+        "assets/media/roof-feature-640.webp"
+      ]
+    },
+    "roof-hero": {
+      "url": "https://images.pexels.com/photos/38028508/pexels-photo-38028508.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/roof-hero.webp",
+      "source": "https://www.pexels.com/photo/roofer-installing-shingles-on-a-sunny-day-38028508/",
+      "alt": "Roofer installing shingles in Texas",
+      "page": "services/roofing/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/roof-hero-780.webp"
+      ]
+    },
+    "roof-motion": {
+      "url": "https://videos.pexels.com/video-files/2675565/2675565-uhd_4096_2160_24fps.mp4",
+      "file": "assets/media/roof-motion.mp4",
+      "source": "https://www.pexels.com/video/a-hard-working-man-2675565/",
+      "alt": "Roofer installing shingles in safety gear",
+      "page": "index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Up to 10 seconds at 1280 px wide, 24 fps, H.264/MP4, silent and fast-start"
+    },
+    "roof-replacement": {
+      "url": "https://images.pexels.com/photos/33501308/pexels-photo-33501308.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/roof-replacement.webp",
+      "source": "https://www.pexels.com/photo/historic-home-roof-replacement-in-weatherford-33501308/",
+      "alt": "Residential roof replacement in Weatherford",
+      "page": "services/roofing/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/roof-replacement-640.webp"
+      ]
+    },
+    "roof-service-card": {
+      "url": "https://images.pexels.com/photos/9431615/pexels-photo-9431615.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/roof-service-card.webp",
+      "source": "https://www.pexels.com/photo/handyman-putting-roof-tiles-on-roof-9431615/",
+      "alt": "Worker installing roofing materials",
+      "page": "services/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/roof-service-card-640.webp"
+      ]
+    },
+    "services-hero": {
+      "url": "https://images.pexels.com/photos/36777845/pexels-photo-36777845.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/services-hero.webp",
+      "source": "https://www.pexels.com/photo/modern-suburban-two-story-home-with-garage-36777845/",
+      "alt": "Suburban house with gabled roof, garage, siding and landscaped yard",
+      "page": "services/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/services-hero-780.webp"
+      ]
+    }
+  }
+}

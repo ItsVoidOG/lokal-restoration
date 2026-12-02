@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://itsvoidog.github.io/lokal-restoration/sitemap.xml
