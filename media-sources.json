@@ -110,13 +110,13 @@
       ]
     },
     "drone-one": {
-      "url": "https://videos.pexels.com/video-files/4198812/4198812-uhd_3840_2160_24fps.mp4",
+      "url": "https://videos.pexels.com/video-files/4198818/4198818-uhd_3840_2160_24fps.mp4",
       "file": "assets/media/drone-one.mp4",
-      "source": "https://www.pexels.com/video/4198812/",
+      "source": "https://www.pexels.com/video/drone-shot-over-a-house-under-construction-4198818/",
       "page": "index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
-      "transforms": "Up to 10 seconds at 1280 px wide, 24 fps, H.264/MP4, silent and fast-start"
+      "transforms": "Eight-second cut at 1280 px wide, 24 fps, H.264/MP4, silent and fast-start"
     },
     "exterior-hero": {
       "url": "https://images.pexels.com/photos/4469163/pexels-photo-4469163.jpeg?auto=compress&cs=tinysrgb&w=1600",
@@ -288,9 +288,9 @@
       ]
     },
     "hero": {
-      "url": "https://videos.pexels.com/video-files/4198812/4198812-uhd_3840_2160_24fps.mp4",
+      "url": "https://videos.pexels.com/video-files/4198818/4198818-uhd_3840_2160_24fps.mp4",
       "file": "assets/media/hero.webp",
-      "source": "https://www.pexels.com/video/4198812/",
+      "source": "https://www.pexels.com/video/drone-shot-over-a-house-under-construction-4198818/",
       "page": "index.html",
       "alt": "Illustrative frame from the drone-one hero footage",
       "license": "https://www.pexels.com/license/",
@@ -344,25 +344,25 @@
       "transforms": "Up to 10 seconds at 1280 px wide, 24 fps, H.264/MP4, silent and fast-start"
     },
     "hero-fencing-poster": {
-      "url": "https://videos.pexels.com/video-files/34551328/14639705_3840_2160_24fps.mp4",
+      "url": "https://www.pexels.com/download/video/6237670/",
       "file": "assets/media/hero-fencing-poster.webp",
-      "source": "https://www.pexels.com/video/serene-backyard-with-sunlit-foliage-and-fence-34551328/",
+      "source": "https://www.pexels.com/video/a-close-up-video-of-a-house-fence-6237670/",
       "page": "index.html",
-      "alt": "Illustrative frame from the fencing hero footage",
+      "alt": "Illustrative frame of a natural wood fence along a residential path",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "derived_from": "hero-fencing-video",
       "transforms": "First decoded frame exported as WebP"
     },
     "hero-fencing-video": {
-      "url": "https://videos.pexels.com/video-files/34551328/14639705_3840_2160_24fps.mp4",
+      "url": "https://www.pexels.com/download/video/6237670/",
       "file": "assets/media/hero-fencing-video.mp4",
-      "source": "https://www.pexels.com/video/serene-backyard-with-sunlit-foliage-and-fence-34551328/",
+      "source": "https://www.pexels.com/video/a-close-up-video-of-a-house-fence-6237670/",
       "page": "index.html",
       "alt": "Sunlit backyard with wooden fencing",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
-      "transforms": "Up to 10 seconds at 1280 px wide, 24 fps, H.264/MP4, silent and fast-start"
+      "transforms": "Eight-second cut from 00:05.5, 1280×720, 24 fps, H.264/MP4, silent and fast-start"
     },
     "hero-gutters-poster": {
       "url": "https://videos.pexels.com/video-files/3999403/3999403-hd_1920_1080_24fps.mp4",
