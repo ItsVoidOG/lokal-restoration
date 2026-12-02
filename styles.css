@@ -640,6 +640,9 @@ address {
 .service-considerations {
   background: var(--white);
 }
+.service-considerations {
+  padding-block: var(--section);
+}
 .section-head,
 .service-topics-header {
   display: grid;
