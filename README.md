@@ -1,6 +1,6 @@
 # Lokal Restoration LLC
 
-Nine-page static website for a roofing and exterior construction company in Mustang, Oklahoma. The site uses plain HTML, CSS and JavaScript. Assets, fonts and videos are included. There is no install or build step.
+Thirteen-page static website for a storm restoration, roofing and exterior construction company in Mustang, Oklahoma. The site uses plain HTML, CSS and JavaScript. Assets, fonts and videos are included. There is no install or build step.
 
 ## Preview
 
@@ -14,14 +14,23 @@ Serve the parent directory and open `/lokal-restoration/` to preview GitHub Page
 
 ## Project layout
 
-- `index.html` — Homepage and five-service video carousel.
-- `services/` — Service directory and five detail pages.
-- `about/` and `contact/` — Company information and estimate requests.
-- `styles.css` and `script.js` — Shared layouts and interactions.
+- `index.html` — Homepage: video carousel, company intro, services, storm restoration, a hail and wind field guide, the restoration process, a "who does what in a claim" section, FAQ and an estimate form.
+- `services/` — Service directory, storm damage restoration and five trade pages (roofing, gutters, fencing, exteriors, construction).
+- `resources/` — Homeowner resource center (claim roadmap, choosing a contractor) and `resources/insurance-policy/` (policy guide).
+- `faq/` — Grouped FAQ with FAQPage structured data.
+- `about/` and `contact/` — Company information, "why choose Lokal" and estimate requests.
+- `styles.css` and `script.js` — Shared layouts and interactions. V2 styles are grouped at the end of `styles.css`.
 - `assets/` — Lokal branding, licensed photography and video derivatives, and self-hosted fonts.
 - `media-sources.json` — Source URLs, usage, transformations, and license references.
+- `CLIENT-CHECKLIST.md` — Client facts and assets still needed. Nothing on that list is published.
 
-V14 is the baseline on `main`. Review the final polish branch before a merge or deployment.
+## Maintenance scripts (Python standard library only)
+
+- `python scripts/sync-layout.py` — Writes the shared header, navigation, footer, mobile call bar and related-service links into every page. Edit navigation here, not in each page.
+- `python scripts/prepare-seo.py <https-url>` — Regenerates canonical URLs, Open Graph URLs, JSON-LD, `sitemap.xml` and `robots.txt`.
+- `python scripts/check-links.py` — Checks that every internal link, asset and `#anchor` resolves and that all JSON-LD parses.
+
+When you add a page, add its route to both `sync-layout.py` and `prepare-seo.py`, then run all three scripts.
 
 ## Estimate requests
 

@@ -1,63 +1,76 @@
 function setupNavigation() {
   const nav = document.querySelector("#nav");
-  const menu = document.querySelector(".menu-button");
-  const services = nav.querySelector(".service-menu");
-  const summary = services.querySelector("summary");
+  const menuButton = document.querySelector(".menu-button");
+  const menus = [...nav.querySelectorAll(".service-menu")];
   const narrow = matchMedia("(max-width: 800px)");
 
-  function closeMenu(restoreFocus = false) {
+  function menuContaining(node) {
+    return menus.find((menu) => menu.contains(node));
+  }
+
+  function closeMenus(except) {
+    menus.forEach((menu) => {
+      if (menu !== except) menu.open = false;
+    });
+  }
+
+  function closeNav(restoreFocus = false) {
     nav.classList.remove("open");
-    services.open = false;
-    menu.setAttribute("aria-expanded", "false");
-    menu.setAttribute("aria-label", "Open menu");
-    if (restoreFocus) menu.focus();
+    closeMenus();
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Open menu");
+    if (restoreFocus) menuButton.focus();
   }
 
   document.documentElement.classList.add("nav-enhanced");
-  menu.addEventListener("click", () => {
+  menuButton.addEventListener("click", () => {
     if (nav.classList.contains("open")) {
-      closeMenu();
+      closeNav();
       return;
     }
     nav.classList.add("open");
-    menu.setAttribute("aria-expanded", "true");
-    menu.setAttribute("aria-label", "Close menu");
+    menuButton.setAttribute("aria-expanded", "true");
+    menuButton.setAttribute("aria-label", "Close menu");
     nav.querySelector("a").focus();
   });
 
   document.addEventListener("keydown", (event) => {
     if (event.key !== "Escape") return;
-    if (services.open) {
-      services.open = false;
-      summary.focus();
+    const openMenu = menus.find((menu) => menu.open);
+    if (openMenu) {
+      openMenu.open = false;
+      openMenu.querySelector("summary").focus();
     } else if (nav.classList.contains("open")) {
-      closeMenu(true);
+      closeNav(true);
     }
   });
 
   document.addEventListener("pointerdown", (event) => {
-    if (!services.contains(event.target)) services.open = false;
-    if (!nav.contains(event.target) && !menu.contains(event.target))
-      closeMenu();
+    closeMenus(menuContaining(event.target));
+    if (!nav.contains(event.target) && !menuButton.contains(event.target))
+      closeNav();
   });
 
   nav.addEventListener("focusout", (event) => {
     if (!event.relatedTarget) return;
-    if (!services.contains(event.relatedTarget)) services.open = false;
-    if (!nav.contains(event.relatedTarget) && event.relatedTarget !== menu)
-      closeMenu();
+    closeMenus(menuContaining(event.relatedTarget));
+    if (!nav.contains(event.relatedTarget) && event.relatedTarget !== menuButton)
+      closeNav();
   });
 
   nav.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {
-      if (nav.classList.contains("open")) closeMenu(true);
-      else if (services.open) {
-        services.open = false;
-        summary.focus();
-      }
+      if (nav.classList.contains("open")) closeNav(true);
+      else closeMenus();
     });
   });
-  narrow.addEventListener("change", () => closeMenu());
+  // Only one dropdown stays open at a time.
+  menus.forEach((menu) =>
+    menu.addEventListener("toggle", () => {
+      if (menu.open) closeMenus(menu);
+    }),
+  );
+  narrow.addEventListener("change", () => closeNav());
 }
 
 function setupHero(hero, reducedMotion) {
@@ -473,13 +486,16 @@ function setupEstimate(form) {
   function prepareRequest() {
     const fields = new FormData(form);
     const title = service.selectedOptions[0].text;
+    const optional = (name) => (fields.get(name) || "").trim() || "Not provided";
     return {
       subject: `Lokal estimate request — ${title}`,
       body: [
         `Name: ${fields.get("name").trim()}`,
         `Phone: ${fields.get("phone").trim()}`,
-        `Email: ${fields.get("email").trim() || "Not provided"}`,
+        `Email: ${optional("email")}`,
+        `Address: ${optional("address")}`,
         `Service: ${title}`,
+        `Insurance claim: ${optional("claim")}`,
         "",
         "Project details:",
         fields.get("details").trim(),

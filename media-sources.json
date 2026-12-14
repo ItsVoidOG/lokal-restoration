@@ -254,7 +254,7 @@
       "file": "assets/media/gutter-care.webp",
       "source": "https://unsplash.com/photos/a-close-up-of-a-rain-gutter-on-a-roof-ZzZouwiQWV0",
       "alt": "Close view of a residential roof and rain gutter",
-      "page": "services/gutters/index.html",
+      "page": "services/gutters/index.html, services/storm-damage/index.html, services/index.html",
       "license": "https://unsplash.com/license",
       "license_name": "Unsplash License",
       "transforms": "Resized and converted to WebP",
@@ -328,12 +328,15 @@
       "url": "https://videos.pexels.com/video-files/17170560/17170560-hd_1920_1080_30fps.mp4",
       "file": "assets/media/hero-exteriors-poster.webp",
       "source": "https://www.pexels.com/video/drone-house-in-the-suburbs-17170560/",
-      "page": "index.html",
+      "page": "index.html, services/storm-damage/index.html (page hero)",
       "alt": "Illustrative frame from the exteriors hero footage",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "derived_from": "hero-exteriors-video",
-      "transforms": "First decoded frame exported as WebP"
+      "transforms": "First decoded frame exported as WebP",
+      "variants": [
+        "assets/media/hero-exteriors-poster-780.webp"
+      ]
     },
     "hero-exteriors-video": {
       "url": "https://videos.pexels.com/video-files/17170560/17170560-hd_1920_1080_30fps.mp4",
@@ -478,7 +481,7 @@
       "file": "assets/media/services-hero.webp",
       "source": "https://www.pexels.com/photo/modern-suburban-two-story-home-with-garage-36777845/",
       "alt": "Suburban house with gabled roof, garage, siding and landscaped yard",
-      "page": "services/index.html",
+      "page": "services/index.html, resources/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",

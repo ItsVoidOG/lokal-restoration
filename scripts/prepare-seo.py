@@ -10,6 +10,7 @@ from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parents[1]
 SERVICES = {
+    "storm-damage": "Storm damage restoration",
     "roofing": "Roof repair and replacement",
     "gutters": "Gutter repair and replacement",
     "fencing": "Fence repair and replacement",
@@ -20,9 +21,13 @@ PAGES = {
     "": "Home",
     "about/": "About",
     "services/": "Services",
-    **{f"services/{slug}/": slug.title() for slug in SERVICES},
+    **{f"services/{slug}/": slug.replace("-", " ").title() for slug in SERVICES},
+    "resources/": "Homeowner Resources",
+    "resources/insurance-policy/": "Understanding Your Policy",
+    "faq/": "FAQ",
     "contact/": "Contact",
 }
+COMPANY_PAGES = ("", "about/", "contact/", "faq/")
 START = "<!-- Deployment SEO -->"
 END = "<!-- End deployment SEO -->"
 
@@ -49,7 +54,8 @@ def business(base):
 
 
 def breadcrumbs(base, route):
-    path = ["", "services/", route] if route.count("/") > 1 else ["", route]
+    parts = route.strip("/").split("/")
+    path = [""] + ["/".join(parts[: i + 1]) + "/" for i in range(len(parts))]
     return {
         "@type": "BreadcrumbList",
         "@id": base + route + "#breadcrumbs",
@@ -63,10 +69,11 @@ def breadcrumbs(base, route):
 def metadata(base, route):
     url = base + route
     company = business(base)
-    nodes = [company] if route in ("", "about/", "contact/") or route.count("/") > 1 else []
+    is_service = route.startswith("services/") and route.count("/") > 1
+    nodes = [company] if route in COMPANY_PAGES or is_service else []
     if route:
         nodes.append(breadcrumbs(base, route))
-    if route.count("/") > 1:
+    if is_service:
         slug = route.strip("/").split("/")[-1]
         nodes.append({
             "@type": "Service",
