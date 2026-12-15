@@ -726,24 +726,69 @@ function setupTrades(root) {
   });
 }
 
+// Links the roof drawing to its list. Pointing previews a part, and choosing one keeps it lit.
+function setupRoof(root) {
+  const parts = [...root.querySelectorAll("[data-part], [data-mark]")];
+  const figure = root.querySelector(".system-figure");
+  let chosen = null;
+  const numberOf = (element) => element.dataset.part ?? element.dataset.mark;
+  function show(number) {
+    figure.classList.toggle("has-part", Boolean(number));
+    parts.forEach((part) => part.classList.toggle("is-on", numberOf(part) === number));
+  }
+  function choose(number) {
+    chosen = chosen === number ? null : number;
+    buttons.forEach((button, key) =>
+      button.setAttribute("aria-pressed", String(key === chosen)),
+    );
+    show(chosen);
+  }
+  const buttons = new Map();
+  root.querySelectorAll(".parts li").forEach((item) => {
+    const row = item.firstElementChild;
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = row.className;
+    button.setAttribute("aria-pressed", "false");
+    button.append(...row.childNodes);
+    row.replaceWith(button);
+    buttons.set(item.dataset.part, button);
+  });
+  for (const target of root.querySelectorAll(".parts li, [data-mark], .roof-art [data-part]")) {
+    const number = numberOf(target);
+    target.addEventListener("click", () => choose(number));
+    target.addEventListener("pointerenter", (event) => {
+      if (event.pointerType === "mouse") show(number);
+    });
+    target.addEventListener("pointerleave", (event) => {
+      if (event.pointerType === "mouse") show(chosen);
+    });
+  }
+}
+
 // Hides only what is still below the fold, then plays each entrance once.
 function setupEntrances() {
   if (reducedMotion.matches || !("IntersectionObserver" in window)) return;
-  const observer = new IntersectionObserver(
-    (entries) => {
-      for (const { target, isIntersecting } of entries) {
-        if (!isIntersecting) continue;
-        target.classList.remove("pre");
-        observer.unobserve(target);
-      }
-    },
-    { rootMargin: "0px 0px -48px 0px" },
-  );
-  document.querySelectorAll("[data-wipe], [data-enter]").forEach((element) => {
-    if (element.getBoundingClientRect().top < innerHeight) return;
-    element.classList.add("pre");
-    observer.observe(element);
-  });
+  const enter = (selector, rootMargin) => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const { target, isIntersecting } of entries) {
+          if (!isIntersecting) continue;
+          target.classList.remove("pre");
+          observer.unobserve(target);
+        }
+      },
+      { rootMargin },
+    );
+    document.querySelectorAll(selector).forEach((element) => {
+      if (element.getBoundingClientRect().top < innerHeight) return;
+      element.classList.add("pre");
+      observer.observe(element);
+    });
+  };
+  enter("[data-wipe], [data-enter]", "0px 0px -48px 0px");
+  // The drawings need to be well in view before they start.
+  enter("[data-stage]", "0px 0px -24% 0px");
 }
 
 // Marks the section being read in the on-page contents list.
@@ -772,6 +817,7 @@ setupNavigation();
 setupEntrances();
 const fieldGuide = document.querySelector(".fg");
 const trades = document.querySelector(".trades");
+const roof = document.querySelector(".system-grid");
 const contents = document.querySelector(".guide-toc");
 const hero = document.querySelector(".hero");
 const feature = document.querySelector(".feature-loop");
@@ -779,6 +825,7 @@ const estimate = document.querySelector("#estimate");
 if (hero) setupHero(hero, reducedMotion);
 if (fieldGuide) setupFieldGuide(fieldGuide);
 if (trades) setupTrades(trades);
+if (roof) setupRoof(roof);
 if (contents) setupContents(contents);
 if (feature) setupFeature(feature, reducedMotion);
 if (estimate) setupEstimate(estimate);
