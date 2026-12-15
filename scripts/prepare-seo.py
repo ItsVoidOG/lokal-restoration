@@ -32,6 +32,7 @@ PAGES = {
     "resources/roof-care/": "Roof Care",
     "faq/": "FAQ",
     "contact/": "Contact",
+    "photo-credits/": "Photo Credits",
 }
 COMPANY_PAGES = ("", "about/", "contact/", "faq/")
 START = "<!-- Deployment SEO -->"

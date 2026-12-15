@@ -22,19 +22,20 @@ function setupNavigation() {
 
   function closeNav(restoreFocus = false) {
     nav.classList.remove("open");
+    header.classList.remove("menu-open");
     closeMenus();
     menuButton.setAttribute("aria-expanded", "false");
     menuButton.setAttribute("aria-label", "Open menu");
     if (restoreFocus) menuButton.focus();
   }
 
-  document.documentElement.classList.add("nav-enhanced");
   menuButton.addEventListener("click", () => {
     if (nav.classList.contains("open")) {
       closeNav();
       return;
     }
     nav.classList.add("open");
+    header.classList.add("menu-open");
     menuButton.setAttribute("aria-expanded", "true");
     menuButton.setAttribute("aria-label", "Close menu");
     nav.querySelector("a").focus();
@@ -82,15 +83,16 @@ function setupNavigation() {
 function setupHero(hero, reducedMotion) {
   const media = hero.querySelector(".hero-media");
   const poster = hero.querySelector(".motion-fallback");
-  const controls = hero.querySelector(".hero-bottom");
-  const toggle = controls.querySelector(".motion-toggle");
-  const dots = [...controls.querySelectorAll(".hero-dot")];
+  const selector = hero.querySelector(".hero-wayfinder");
+  const toggle = hero.querySelector(".motion-toggle");
+  const dots = [...selector.querySelectorAll(".hero-dot")];
   const serviceLink = hero.querySelector(".hero-service-link");
-  const status = controls.querySelector(".hero-status");
+  const status = hero.querySelector(".hero-status");
   const first = media.querySelector("video");
   const second = first.cloneNode(false);
   const dataSaver = Boolean(navigator.connection?.saveData);
-  const rotationDelay = 8000;
+  const rotationDelay = 8000; // Matches the .progress animation in styles.css.
+  const fadeTime = 750; // Matches --slow in styles.css.
 
   media.append(second);
   second.muted = first.muted = true;
@@ -99,6 +101,7 @@ function setupHero(hero, reducedMotion) {
   let buffer = first;
   let selection = null;
   let rotationTimer;
+  let fadeTimer;
   let paused = false;
   let inView = true;
   let hovering = false;
@@ -112,7 +115,6 @@ function setupHero(hero, reducedMotion) {
   function updateToggle() {
     const motionEnabled = allowMotion();
     toggle.hidden = !motionEnabled;
-    toggle.textContent = paused ? "Play" : "Pause";
     toggle.setAttribute(
       "aria-label",
       paused ? "Play slideshow" : "Pause slideshow",
@@ -121,7 +123,10 @@ function setupHero(hero, reducedMotion) {
 
   function scheduleRotation() {
     clearTimeout(rotationTimer);
+    hero.classList.remove("is-rotating");
     if (!selection && canPlay() && !hovering && !keyboardFocus) {
+      void hero.offsetWidth; // Restart the progress bar together with the timer.
+      hero.classList.add("is-rotating");
       rotationTimer = setTimeout(
         () => selectSlide((active + 1) % dots.length),
         rotationDelay,
@@ -138,7 +143,7 @@ function setupHero(hero, reducedMotion) {
   }
 
   function preloadNext() {
-    if (visibleVideo && canPlay() && !selection) {
+    if (visibleVideo && canPlay() && !selection && !fadeTimer) {
       loadClip(buffer, dots[(active + 1) % dots.length].dataset.src);
     }
   }
@@ -151,25 +156,45 @@ function setupHero(hero, reducedMotion) {
       dot.setAttribute("aria-pressed", String(i === index)),
     );
     serviceLink.href = `services/${service}/`;
-    serviceLink.textContent = `Explore ${name}`;
+    const label = `Explore ${name}`;
+    if (serviceLink.textContent.trim() !== label) {
+      const text = document.createElement("span");
+      text.textContent = label;
+      serviceLink.replaceChildren(text);
+      serviceLink.classList.add("swap");
+    }
     if (manual)
       status.textContent = `Slide ${index + 1} of ${dots.length}: ${name}`;
   }
 
+  // Retire whatever sits beneath the current clip once it has faded in.
+  function endFade() {
+    clearTimeout(fadeTimer);
+    fadeTimer = undefined;
+    poster.hidden = Boolean(visibleVideo);
+    if (buffer.classList.contains("leaving")) {
+      buffer.classList.remove("leaving");
+      buffer.pause();
+    }
+  }
+
   function showFrame(video) {
+    endFade();
     const previous = visibleVideo;
+    if (previous && previous !== video) {
+      previous.classList.replace("playing", "leaving");
+    }
     video.classList.add("playing");
     visibleVideo = video;
     buffer = video === first ? second : first;
-    // Both visibility changes run in the same task, leaving no empty paint between videos.
-    if (previous && previous !== video) {
-      previous.classList.remove("playing");
-      previous.pause();
-    }
-    poster.hidden = true;
+    fadeTimer = setTimeout(() => {
+      endFade();
+      preloadNext();
+    }, fadeTime);
   }
 
   function showPoster() {
+    endFade();
     poster.hidden = false;
     visibleVideo?.classList.remove("playing");
     visibleVideo?.pause();
@@ -255,6 +280,7 @@ function setupHero(hero, reducedMotion) {
       return;
     }
 
+    endFade();
     const dot = dots[index];
     const controller = new AbortController();
     const request = {
@@ -354,26 +380,27 @@ function setupHero(hero, reducedMotion) {
     paused = !paused;
     syncMotion();
   });
-  controls.addEventListener("pointerenter", (event) => {
+  selector.addEventListener("pointerenter", (event) => {
     if (event.pointerType !== "mouse") return;
     hovering = true;
     scheduleRotation();
   });
-  controls.addEventListener("pointerleave", () => {
+  selector.addEventListener("pointerleave", () => {
     hovering = false;
     scheduleRotation();
   });
-  controls.addEventListener("focusin", (event) => {
-    keyboardFocus = event.target.matches(":focus-visible");
-    scheduleRotation();
-  });
-  controls.addEventListener("focusout", (event) => {
-    if (controls.contains(event.relatedTarget)) return;
-    keyboardFocus = false;
-    scheduleRotation();
-  });
-  controls
-    .querySelector(".hero-wayfinder")
+  for (const control of [selector, toggle]) {
+    control.addEventListener("focusin", (event) => {
+      keyboardFocus = event.target.matches(":focus-visible");
+      scheduleRotation();
+    });
+    control.addEventListener("focusout", (event) => {
+      if (control.contains(event.relatedTarget)) return;
+      keyboardFocus = false;
+      scheduleRotation();
+    });
+  }
+  selector
     .addEventListener("keydown", (event) => {
       if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key))
         return;
@@ -577,42 +604,55 @@ function setupEstimate(form) {
 
 function setupFieldGuide(root) {
   const index = root.querySelector(".fg-index");
+  const plates = root.querySelector(".fg-panels");
   const tabs = [...root.querySelectorAll(".fg-tab")];
   const panels = tabs.map((tab) => root.querySelector(tab.getAttribute("href")));
+  const arrow = (path) =>
+    `<svg aria-hidden="true" width="24" height="16" viewBox="0 0 24 16" fill="none" stroke="currentColor" stroke-width="2.4"><path d="${path}"/></svg>`;
 
-  let current = 0;
+  let current = -1;
   const pager = document.createElement("div");
   pager.className = "fg-pager";
-  pager.innerHTML = `
-    <button type="button" aria-label="Previous example">←</button>
-    <span aria-live="polite" aria-atomic="true"></span>
-    <button type="button" aria-label="Next example">→</button>`;
-  index.after(pager);
+  pager.innerHTML = `<div>
+    <button type="button" aria-label="Previous example">${arrow("M24 8H2M9 1 2 8l7 7")}</button>
+    <span aria-hidden="true"></span>
+    <button type="button" aria-label="Next example">${arrow("M0 8h22M15 1l7 7-7 7")}</button></div>
+    <p class="sr-only" aria-live="polite"></p>`;
+  plates.append(pager);
+  const step = (offset) =>
+    select((current + offset + tabs.length) % tabs.length, { announce: true });
   pager.querySelectorAll("button").forEach((button, i) => {
-    button.addEventListener("click", () => {
-      select((current + (i ? 1 : -1) + tabs.length) % tabs.length);
-    });
+    button.addEventListener("click", () => step(i ? 1 : -1));
   });
 
-  function select(next, focus = false, updateHash = true) {
+  function select(next, { focus = false, announce = false, updateHash = true } = {}) {
+    if (next === current) return;
+    const previous = current;
     current = next;
-    const number = String(next + 1).padStart(2, "0");
-    const total = String(tabs.length).padStart(2, "0");
-    pager.querySelector("span").textContent =
-      `${number} / ${total}   ·   ${tabs[next].textContent.trim()}`;
-    tabs.forEach((tab, i) => {
-      const on = i === next;
-      tab.setAttribute("aria-selected", String(on));
-      tab.tabIndex = on ? 0 : -1;
-      panels[i].classList.toggle("is-active", on);
-    });
+    root.classList.toggle("has-changed", previous >= 0);
     const tab = tabs[next];
+    pager.querySelector("span").textContent = `${next + 1} of ${tabs.length}`;
+    if (announce) {
+      pager.querySelector("[aria-live]").textContent =
+        `Example ${next + 1} of ${tabs.length}: ${tab.textContent.trim()}`;
+    }
+    tabs.forEach((other, i) => {
+      const on = i === next;
+      other.setAttribute("aria-selected", String(on));
+      other.tabIndex = on ? 0 : -1;
+      panels[i].classList.toggle("is-active", on);
+      // The outgoing photograph stays beneath while the next one wipes across it.
+      panels[i].classList.toggle("was-active", i === previous);
+    });
     if (updateHash) history.replaceState(null, "", tab.getAttribute("href"));
     // Keep the chosen thumbnail in view on narrow screens without moving the page.
-    const box = tab.closest(".fg-group").getBoundingClientRect();
-    const frame = index.getBoundingClientRect();
-    if (box.left < frame.left || box.right > frame.right) {
-      index.scrollLeft += box.left - frame.left - 4;
+    if (index.scrollWidth > index.clientWidth) {
+      const box = tab.getBoundingClientRect();
+      const frame = index.getBoundingClientRect();
+      index.scrollTo({
+        left: index.scrollLeft + box.left - frame.left - (frame.width - box.width) / 2,
+        behavior: previous < 0 || reducedMotion.matches ? "auto" : "smooth",
+      });
     }
     if (focus) tab.focus({ preventScroll: true });
   }
@@ -629,28 +669,112 @@ function setupFieldGuide(root) {
       select(i);
     });
     tab.addEventListener("keydown", (event) => {
-      const keys = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 };
+      const keys = {
+        ArrowRight: i + 1, ArrowDown: i + 1, ArrowLeft: i - 1, ArrowUp: i - 1,
+        Home: 0, End: tabs.length - 1,
+      };
       if (event.key === " ") {
         event.preventDefault();
         select(i);
       }
       if (!(event.key in keys)) return;
       event.preventDefault();
-      select((keys[event.key] + tabs.length) % tabs.length, true);
+      select((keys[event.key] + tabs.length) % tabs.length, { focus: true });
     });
   });
+
+  let start = null;
+  plates.addEventListener("touchstart", (event) => {
+    start = event.touches.length === 1 ? event.touches[0] : null;
+  }, { passive: true });
+  plates.addEventListener("touchend", (event) => {
+    if (!start) return;
+    const dx = event.changedTouches[0].clientX - start.clientX;
+    const dy = event.changedTouches[0].clientY - start.clientY;
+    start = null;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) step(dx < 0 ? 1 : -1);
+  }, { passive: true });
+
   root.classList.add("fg-enhanced");
   const linked = tabs.findIndex((tab) => tab.getAttribute("href") === location.hash);
-  select(Math.max(linked, 0), false, false);
+  select(Math.max(linked, 0), { updateHash: false });
 }
 
-setupNavigation();
-const fieldGuide = document.querySelector(".fg");
-if (fieldGuide) setupFieldGuide(fieldGuide);
+// Pointing at a trade, or tabbing to it, brings up its photograph.
+function setupTrades(root) {
+  const items = [...root.querySelectorAll(".trade-list li")];
+  let current = items[0];
+  current.classList.add("is-active");
+  root.classList.add("is-live");
+  function show(item) {
+    if (item === current) return;
+    root.classList.add("has-changed");
+    items.forEach((other) => other.classList.toggle("was-active", other === current));
+    current.classList.remove("is-active");
+    item.classList.add("is-active");
+    current = item;
+  }
+  items.forEach((item) => {
+    item.addEventListener("pointerenter", (event) => {
+      if (event.pointerType === "mouse") show(item);
+    });
+    item.addEventListener("focusin", () => show(item));
+  });
+}
+
+// Hides only what is still below the fold, then plays each entrance once.
+function setupEntrances() {
+  if (reducedMotion.matches || !("IntersectionObserver" in window)) return;
+  const observer = new IntersectionObserver(
+    (entries) => {
+      for (const { target, isIntersecting } of entries) {
+        if (!isIntersecting) continue;
+        target.classList.remove("pre");
+        observer.unobserve(target);
+      }
+    },
+    { rootMargin: "0px 0px -14% 0px" },
+  );
+  document.querySelectorAll("[data-wipe], [data-enter]").forEach((element) => {
+    if (element.getBoundingClientRect().top < innerHeight) return;
+    element.classList.add("pre");
+    observer.observe(element);
+  });
+}
+
+// Marks the section being read in the on-page contents list.
+function setupContents(toc) {
+  if (!("IntersectionObserver" in window)) return;
+  const links = new Map(
+    [...toc.querySelectorAll("a")].map((link) => [
+      document.querySelector(link.getAttribute("href")),
+      link,
+    ]),
+  );
+  const observer = new IntersectionObserver(
+    (entries) => {
+      const entry = entries.find((item) => item.isIntersecting);
+      if (!entry) return;
+      links.forEach((link) => link.removeAttribute("aria-current"));
+      links.get(entry.target).setAttribute("aria-current", "true");
+    },
+    { rootMargin: "-22% 0px -70% 0px" },
+  );
+  links.forEach((_, section) => observer.observe(section));
+}
+
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+setupNavigation();
+setupEntrances();
+const fieldGuide = document.querySelector(".fg");
+const trades = document.querySelector(".trades");
+const contents = document.querySelector(".guide-toc");
 const hero = document.querySelector(".hero");
 const feature = document.querySelector(".feature-loop");
 const estimate = document.querySelector("#estimate");
 if (hero) setupHero(hero, reducedMotion);
+if (fieldGuide) setupFieldGuide(fieldGuide);
+if (trades) setupTrades(trades);
+if (contents) setupContents(contents);
 if (feature) setupFeature(feature, reducedMotion);
 if (estimate) setupEstimate(estimate);

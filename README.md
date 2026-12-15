@@ -1,6 +1,6 @@
 # Lokal Restoration LLC
 
-Seventeen-page static website for a storm restoration, roofing and exterior construction company in Mustang, Oklahoma. The site uses plain HTML, CSS and JavaScript. Assets, fonts and videos are included. There is no install or build step.
+Static website (17 content pages plus a photo credits page) for a storm restoration, roofing and exterior construction company in Mustang, Oklahoma. The site uses plain HTML, CSS and JavaScript. Assets, fonts and videos are included. There is no install or build step.
 
 ## Preview
 
@@ -21,7 +21,8 @@ Serve the parent directory and open `/lokal-restoration/` to preview GitHub Page
 - `resources/` — Homeowner resource center (claim roadmap, choosing a contractor) and `resources/insurance-policy/` (policy guide).
 - `faq/` — Grouped FAQ with FAQPage structured data.
 - `about/` and `contact/` — Company information, "why choose Lokal" and estimate requests.
-- `styles.css` and `script.js` — Shared layouts and interactions. V2 styles are grouped at the end of `styles.css`.
+- `styles.css` and `script.js` — Shared layouts and interactions. `styles.css` is ordered as tokens, shared pieces, homepage, interior pages, motion, then breakpoints.
+- `photo-credits/` — Author, source, license and changes for every photo and video. Linked from the footer and from each Creative Commons photo.
 - `assets/` — Lokal branding, licensed photography and video derivatives, and self-hosted fonts.
 - `media-sources.json` — Source URLs, usage, transformations, and license references.
 - `CLIENT-CHECKLIST.md` — Client facts and assets still needed. Nothing on that list is published.
@@ -30,9 +31,10 @@ Serve the parent directory and open `/lokal-restoration/` to preview GitHub Page
 
 - `python scripts/sync-layout.py` — Writes the shared header, navigation, footer, mobile call bar and related-service links into every page. Edit navigation here, not in each page.
 - `python scripts/prepare-seo.py <https-url>` — Regenerates canonical URLs, Open Graph URLs, JSON-LD, `sitemap.xml` and `robots.txt`.
+- `python scripts/build-credits.py` — Rebuilds the lists on `photo-credits/` from `media-sources.json`. Run it after changing any photo or video.
 - `python scripts/check-links.py` — Checks that every internal link, asset and `#anchor` resolves and that all JSON-LD parses.
 
-When you add a page, add its route to both `sync-layout.py` and `prepare-seo.py`, then run all three scripts.
+When you add a page, add its route to both `sync-layout.py` and `prepare-seo.py`, then run `sync-layout.py`, `prepare-seo.py` and `check-links.py`.
 
 ## Estimate requests
 
@@ -46,7 +48,14 @@ To post requests to a hosted form service instead, set `data-endpoint="https://.
 
 ## Field guide
 
-The photographic storm guide appears on the homepage and storm damage page with the same markup. Change both together. Each photo keeps its on-page credit, which the Creative Commons licenses require.
+The photographic storm guide appears on the homepage and storm damage page with the same markup. Change both together. Each Creative Commons photo shows its author and links to its entry on `photo-credits/`, where the license, source and changes are listed. Keep both: the licenses require them.
+
+## Motion and design rules
+
+- The 30-degree line comes from the rafter in the logo. Use it on photographs (`.pitch`) and the yellow closing band only.
+- Barlow Condensed capitals are for brand statements and page titles. Section headings use sentence case, and body text uses Manrope.
+- Timings live in the `--quick`, `--medium` and `--slow` tokens. Add `data-wipe` to a photo that should be revealed once; use it sparingly.
+- `prefers-reduced-motion` turns off video, rotation and reveals. If `script.js` does not load, the `js` class is removed and all content and navigation stay visible.
 
 Service estimate links use `?service=roofing#estimate` (or the corresponding service key). An unrecognized query value leaves the choice blank.
 
@@ -60,4 +69,4 @@ python scripts/prepare-seo.py https://itsvoidog.github.io/lokal-restoration/
 
 Use the confirmed custom domain in that command if applicable. The generator is optional for local review and requires only Python’s standard library. Check share previews and the sitemap after deployment. Crawlers read `robots.txt` from the hostname root. On GitHub Pages project hosting, submit the project sitemap directly in Search Console or add its URL to the owner site’s root robots.txt if that site is managed separately. The project-level file is ready for hosting at a custom-domain root after regenerating the URLs.
 
-The site uses illustrative stock photography. Use verified company photos with approval if adding completed projects or staff images. Confirm public use of the business address and logo before launch. See the media manifest for license and source details.
+The site uses illustrative stock photography, which the photo credits page states. Use verified company photos with approval if adding completed projects or staff images. Confirm public use of the business address and logo before launch. See the media manifest for license and source details.

@@ -56,6 +56,8 @@ The site already says or implies these. Each needs a yes, a correction or remova
 
 - Roofing hub, repair, replacement, materials and roof care pages, with their own navigation menu.
 - Photographic storm field guide with licensed, credited images, replacing the line drawing.
+- Photo credits page covering every photo and video, linked from the footer.
+- Two stock photos retired because they showed other contractors’ logos (`gutter-install` and `roof-detail`; noted in `media-sources.json`).
 - Distinct layouts for the gutters, fencing, exteriors and construction pages.
 - Contact forms accept roof repair and roof replacement and record the preferred contact method.
 - Forms are ready for a hosted submission endpoint (off until one is approved).

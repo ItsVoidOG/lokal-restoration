@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <script>document.documentElement.classList.add("js")</script>
     <title>Request an Estimate in Mustang, OK | Lokal Restoration</title>
     <meta
       content="Contact Lokal Restoration LLC in Mustang, Oklahoma for a roofing, gutter, fence, exterior or construction estimate. Call (405) 413-4923 or email us."
@@ -120,32 +121,19 @@
       </div>
     </header>
     <main id="main" tabindex="-1">
-      <section class="subhero photo-subhero" data-page="contact">
-        <div class="shell">
-          <p class="eyebrow">Get in touch</p>
-          <h1>Request an estimate</h1>
-          <p>Call or text for a no-cost storm assessment, or tell us about another project.</p>
-        </div>
-        <div aria-hidden="true" class="subhero-media">
-          <img
-            alt=""
-            decoding="async"
-            fetchpriority="high"
-            src="../assets/media/contact-hero.webp"
-            width="1440"
-            height="960"
-            srcset="
-              ../assets/media/contact-hero-780.webp  780w,
-              ../assets/media/contact-hero.webp     1440w
-            "
-            sizes="100vw"
-          />
+      <section class="page-hero is-contact">
+        <div class="shell hero-text">
+          <ol class="breadcrumb"><li><a href="../">Home</a></li><li aria-current="page">Contact</li></ol>
+          <h1>Request an<br />estimate</h1>
+          <div>
+            <a class="contact-phone" href="tel:+14054134923">(405) 413-4923</a>
+            <p class="intro-line">Call or <a href="sms:+14054134923">text</a> for a no-cost storm assessment, or tell us about another project.</p>
+          </div>
         </div>
       </section>
-      <section class="section">
+      <section class="section section-white contact-page">
         <div class="shell contact-grid">
           <div class="contact-info">
-            <p class="eyebrow">Contact Lokal</p>
             <h2>Talk to Lokal.</h2>
             <address>
               <a class="plain-link" href="tel:+14054134923">(405) 413-4923</a>
@@ -295,19 +283,19 @@
           <a href="mailto:JDtheROOFGUY@gmail.com">JDtheROOFGUY@gmail.com</a>
         </div>
         <nav aria-label="Roofing">
-          <p class="eyebrow">Roofing</p>
+          <p class="footer-heading">Roofing</p>
           <ul><li><a href="../services/roofing/">Roofing overview</a></li><li><a href="../services/roofing/repair/">Roof repair</a></li><li><a href="../services/roofing/replacement/">Roof replacement</a></li><li><a href="../services/roofing/materials/">Roofing materials</a></li><li><a href="../resources/roof-care/">Roof care and warning signs</a></li></ul>
         </nav>
         <nav aria-label="Services">
-          <p class="eyebrow">Services</p>
+          <p class="footer-heading">Services</p>
           <ul><li><a href="../services/storm-damage/">Storm damage restoration</a></li><li><a href="../services/roofing/">Roofing</a></li><li><a href="../services/gutters/">Gutters</a></li><li><a href="../services/fencing/">Fencing</a></li><li><a href="../services/exteriors/">Exteriors</a></li><li><a href="../services/construction/">Construction</a></li><li><a href="../services/">All services</a></li></ul>
         </nav>
         <nav aria-label="Homeowner help">
-          <p class="eyebrow">Homeowner help</p>
+          <p class="footer-heading">Homeowner help</p>
           <ul><li><a href="../resources/">Homeowner resource center</a></li><li><a href="../resources/insurance-policy/">Understanding your policy</a></li><li><a href="../faq/">Frequently asked questions</a></li></ul>
         </nav>
         <div>
-          <p class="eyebrow">Company</p>
+          <p class="footer-heading">Company</p>
           <ul><li><a href="../about/">About Lokal</a></li><li><a href="../contact/" aria-current="page">Contact</a></li><li><a href="#estimate">Request an estimate</a></li></ul>
           <address>2241 West Earl Drive<br />Mustang, OK 73064</address>
         </div>
@@ -315,7 +303,7 @@
       <div class="shell footer-bottom">
         <span>© 2026 Lokal Restoration LLC</span>
         <span>Insurance information on this site is general. Your policy and your insurance company decide coverage.</span>
-        <span>Photography is illustrative and does not show Lokal projects.</span>
+        <a href="../photo-credits/">Photo credits</a>
       </div>
     </footer>
     <nav aria-label="Quick contact" class="action-bar">
@@ -323,6 +311,6 @@
       ><a href="sms:+14054134923">Text</a
       ><a href="#estimate">Get an Estimate</a>
     </nav>
-    <script defer src="../script.js"></script>
+    <script defer src="../script.js" onerror="document.documentElement.classList.remove('js')"></script>
   </body>
 </html>

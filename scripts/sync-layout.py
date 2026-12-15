@@ -41,6 +41,7 @@ PAGES = [
     "resources/roof-care/",
     "faq/",
     "contact/",
+    "photo-credits/",
 ]
 
 SERVICES = [
@@ -141,19 +142,19 @@ def footer(prefix, current):
           <a href="mailto:{EMAIL}">{EMAIL}</a>
         </div>
         <nav aria-label="Roofing">
-          <p class="eyebrow">Roofing</p>
+          <p class="footer-heading">Roofing</p>
           <ul>{items(ROOFING)}</ul>
         </nav>
         <nav aria-label="Services">
-          <p class="eyebrow">Services</p>
+          <p class="footer-heading">Services</p>
           <ul>{items(SERVICES + [("services/", "All services")])}</ul>
         </nav>
         <nav aria-label="Homeowner help">
-          <p class="eyebrow">Homeowner help</p>
+          <p class="footer-heading">Homeowner help</p>
           <ul>{items(RESOURCES)}</ul>
         </nav>
         <div>
-          <p class="eyebrow">Company</p>
+          <p class="footer-heading">Company</p>
           <ul>{items([("about/", "About Lokal"), ("contact/", "Contact")])}<li><a href="{estimate}">Request an estimate</a></li></ul>
           <address>2241 West Earl Drive<br />Mustang, OK 73064</address>{facts}
         </div>
@@ -161,7 +162,7 @@ def footer(prefix, current):
       <div class="shell footer-bottom">
         <span>© 2026 Lokal Restoration LLC</span>
         <span>Insurance information on this site is general. Your policy and your insurance company decide coverage.</span>
-        <span>Photography is illustrative and does not show Lokal projects.</span>
+        {link(prefix, "photo-credits/", current, "Photo credits")}
       </div>
     </footer>
     <nav aria-label="Quick contact" class="action-bar">
@@ -174,13 +175,13 @@ def footer(prefix, current):
 def related(prefix, current):
     roofing = current != "services/roofing/" and current in dict(ROOFING)
     links = "".join(
-        f'<a href="{prefix}{route}"><span>{text}</span><span aria-hidden="true">↗</span></a>'
+        f'<a href="{prefix}{route}"><span>{text}</span><span aria-hidden="true"></span></a>'
         for route, text in (ROOFING if roofing else SERVICES)
         if route != current
     )
     return f"""<nav aria-label="Other services" class="related-services">
         <div class="shell related-services-inner">
-          <p class="eyebrow">{"More about roofing" if roofing else "Explore other services"}</p>
+          <p>{"More about roofing" if roofing else "Explore other services"}</p>
           <div class="related-services-links">{links}</div>
         </div>
       </nav>"""
