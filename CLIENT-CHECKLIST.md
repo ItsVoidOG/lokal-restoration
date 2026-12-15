@@ -15,6 +15,9 @@ The site now carries these claims because the client advertises them. None has b
 - [ ] **Domain and hosting.** Confirm the production host and canonical domain. Prepare canonical URLs, Open Graph tags, the sitemap and robots.txt with `python scripts/prepare-seo.py https://<domain>/`. Confirm HTTPS and redirects with the host before launch.
 - [ ] **Blocker — roofing scope.** The site now leads with roofing and has pages for repair, replacement and materials. Confirm Lokal does both repair and replacement as described, and remove anything it does not do.
 
+- [ ] **Media signoff.** Before launch, open the source and license links on Photo Credits and compare each asset to its original. Check attribution, edits, share-alike terms and visible contractor marks in the full video clips. Keep the illustrative-use notice. The local manifest check does not establish usage rights.
+- [ ] **Launch testing.** Check the final contact routes, mobile call and text handling, email draft and copy fallback on real devices, including Safari and Firefox. Confirm the selected service carries through from each estimate link.
+
 ## 2. Business information to confirm
 
 The site already says or implies these. Each needs a yes, a correction or removal.

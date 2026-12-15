@@ -380,16 +380,19 @@ function setupHero(hero, reducedMotion) {
     paused = !paused;
     syncMotion();
   });
-  selector.addEventListener("pointerenter", (event) => {
-    if (event.pointerType !== "mouse") return;
-    hovering = true;
-    scheduleRotation();
-  });
-  selector.addEventListener("pointerleave", () => {
-    hovering = false;
-    scheduleRotation();
-  });
-  for (const control of [selector, toggle]) {
+  // Keep the destination stable while someone is choosing or following a service.
+  for (const control of [selector, serviceLink]) {
+    control.addEventListener("pointerenter", (event) => {
+      if (event.pointerType !== "mouse") return;
+      hovering = true;
+      scheduleRotation();
+    });
+    control.addEventListener("pointerleave", () => {
+      hovering = false;
+      scheduleRotation();
+    });
+  }
+  for (const control of [selector, toggle, serviceLink]) {
     control.addEventListener("focusin", (event) => {
       keyboardFocus = event.target.matches(":focus-visible");
       scheduleRotation();
@@ -640,6 +643,7 @@ function setupFieldGuide(root) {
       const on = i === next;
       other.setAttribute("aria-selected", String(on));
       other.tabIndex = on ? 0 : -1;
+      panels[i].inert = !on;
       panels[i].classList.toggle("is-active", on);
       // The outgoing photograph stays beneath while the next one wipes across it.
       panels[i].classList.toggle("was-active", i === previous);
@@ -733,7 +737,7 @@ function setupEntrances() {
         observer.unobserve(target);
       }
     },
-    { rootMargin: "0px 0px -14% 0px" },
+    { rootMargin: "0px 0px -48px 0px" },
   );
   document.querySelectorAll("[data-wipe], [data-enter]").forEach((element) => {
     if (element.getBoundingClientRect().top < innerHeight) return;

@@ -14,7 +14,7 @@ Serve the parent directory and open `/lokal-restoration/` to preview GitHub Page
 
 ## Project layout
 
-- `index.html` — Homepage: video carousel, roofing lead, other trades, company strengths, storm restoration, the photographic field guide, the job process, FAQ and an estimate form.
+- `index.html` — Homepage: video carousel, roofing lead, other trades, company strengths, storm restoration, a link to the photographic field guide, the job process, FAQ and an estimate form.
 - `services/` — Service directory, storm damage restoration and five trade pages (roofing, gutters, fencing, exteriors, construction).
 - `services/roofing/repair/`, `replacement/` and `materials/` — Roofing subpages.
 - `resources/roof-care/` — Seasonal roof care and warning signs.
@@ -48,7 +48,7 @@ To post requests to a hosted form service instead, set `data-endpoint="https://.
 
 ## Field guide
 
-The photographic storm guide appears on the homepage and storm damage page with the same markup. Change both together. Each Creative Commons photo shows its author and links to its entry on `photo-credits/`, where the license, source and changes are listed. Keep both: the licenses require them.
+The homepage links to the photographic guide on the storm damage page. Each Creative Commons photo shows its author and links to its entry on `photo-credits/`, where the license, source and changes are listed. Keep both: the licenses require them.
 
 ## Motion and design rules
 

@@ -101,7 +101,7 @@
       "file": "assets/media/drainage.webp",
       "source": "https://www.pexels.com/photo/water-drops-in-gutter-20113440/",
       "alt": "Water dripping from the end of a gutter",
-      "page": "resources/roof-care/index.html, services/gutters/index.html",
+      "page": "index.html, resources/roof-care/index.html, services/gutters/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
@@ -255,7 +255,7 @@
       "file": "assets/media/gutter-care.webp",
       "source": "https://unsplash.com/photos/a-close-up-of-a-rain-gutter-on-a-roof-ZzZouwiQWV0",
       "alt": "Close view of a residential roof and rain gutter",
-      "page": "index.html, services/index.html, services/storm-damage/index.html",
+      "page": "services/index.html, services/storm-damage/index.html",
       "license": "https://unsplash.com/license",
       "license_name": "Unsplash License",
       "transforms": "Resized and converted to WebP",
@@ -282,7 +282,7 @@
       "file": "assets/media/gutters.webp",
       "source": "https://www.pexels.com/photo/rain-gutter-on-a-wall-25907259/",
       "alt": "Downspout mounted on red siding",
-      "page": "index.html, services/gutters/index.html, services/index.html",
+      "page": "services/gutters/index.html, services/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
@@ -503,7 +503,7 @@
       "variants": [
         "assets/media/field-shingles-thumb.webp"
       ],
-      "page": "index.html, services/roofing/index.html, services/storm-damage/index.html"
+      "page": "services/roofing/index.html, services/storm-damage/index.html"
     },
     "field-puncture": {
       "file": "assets/media/field-puncture.webp",
@@ -516,7 +516,7 @@
       "variants": [
         "assets/media/field-puncture-thumb.webp"
       ],
-      "page": "index.html, services/storm-damage/index.html"
+      "page": "services/storm-damage/index.html"
     },
     "field-wear": {
       "file": "assets/media/field-wear.webp",
@@ -529,7 +529,7 @@
       "variants": [
         "assets/media/field-wear-thumb.webp"
       ],
-      "page": "index.html, resources/roof-care/index.html, services/storm-damage/index.html"
+      "page": "resources/roof-care/index.html, services/storm-damage/index.html"
     },
     "field-fence-down": {
       "file": "assets/media/field-fence-down.webp",
@@ -542,7 +542,7 @@
       "variants": [
         "assets/media/field-fence-down-thumb.webp"
       ],
-      "page": "index.html, services/fencing/index.html, services/storm-damage/index.html"
+      "page": "services/fencing/index.html, services/storm-damage/index.html"
     },
     "field-window": {
       "file": "assets/media/field-window.webp",
@@ -555,7 +555,7 @@
       "variants": [
         "assets/media/field-window-thumb.webp"
       ],
-      "page": "index.html, services/storm-damage/index.html"
+      "page": "services/storm-damage/index.html"
     },
     "field-flashing": {
       "file": "assets/media/field-flashing.webp",
@@ -568,7 +568,7 @@
       "variants": [
         "assets/media/field-flashing-thumb.webp"
       ],
-      "page": "index.html, services/storm-damage/index.html"
+      "page": "services/storm-damage/index.html"
     },
     "field-fence-hail": {
       "file": "assets/media/field-fence-hail.webp",
@@ -581,7 +581,7 @@
       "variants": [
         "assets/media/field-fence-hail-thumb.webp"
       ],
-      "page": "index.html, services/storm-damage/index.html"
+      "page": "services/storm-damage/index.html"
     }
   }
 }

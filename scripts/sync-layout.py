@@ -121,7 +121,19 @@ def footer(prefix, current):
     def items(entries):
         return "".join(f"<li>{link(prefix, route, current, text)}</li>" for route, text in entries)
 
-    estimate = "#estimate" if current == "contact/" else f"{prefix}contact/#estimate"
+    service = {
+        "services/roofing/": "roofing",
+        "services/roofing/repair/": "roof-repair",
+        "services/roofing/replacement/": "roof-replacement",
+        "services/roofing/materials/": "roof-replacement",
+        "services/storm-damage/": "storm",
+        "services/gutters/": "gutters",
+        "services/fencing/": "fencing",
+        "services/exteriors/": "exteriors",
+        "services/construction/": "construction",
+    }.get(current)
+    query = f"?service={service}" if service else ""
+    estimate = "#estimate" if current == "contact/" else f"{prefix}contact/{query}#estimate"
     facts = "".join(
         f"<p>{text}</p>"
         for text in (
