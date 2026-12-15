@@ -1,4 +1,10 @@
 function setupNavigation() {
+  const header = document.querySelector(".site-header");
+  function updateHeader() {
+    header.classList.toggle("at-top", window.scrollY < 12);
+  }
+  updateHeader();
+  window.addEventListener("scroll", updateHeader, { passive: true });
   const nav = document.querySelector("#nav");
   const menuButton = document.querySelector(".menu-button");
   const menus = [...nav.querySelectorAll(".service-menu")];
@@ -78,23 +84,7 @@ function setupHero(hero, reducedMotion) {
   const poster = hero.querySelector(".motion-fallback");
   const controls = hero.querySelector(".hero-bottom");
   const toggle = controls.querySelector(".motion-toggle");
-  const banner = document.querySelector(".hero-strip");
-  const header = document.querySelector(".site-header");
-  if (header && banner && "ResizeObserver" in window) {
-    const fitHeroToViewport = () => {
-      const surroundingHeight =
-        header.getBoundingClientRect().height + banner.getBoundingClientRect().height;
-      hero.style.setProperty("--hero-surrounding-height", `${surroundingHeight}px`);
-    };
-    const sizeObserver = new ResizeObserver(fitHeroToViewport);
-    sizeObserver.observe(header);
-    sizeObserver.observe(banner);
-    fitHeroToViewport();
-  }
   const dots = [...controls.querySelectorAll(".hero-dot")];
-  const count = hero.querySelector(".hero-count");
-  const label = hero.querySelector(".hero-service-name");
-  const mobileLabel = controls.querySelector(".hero-mobile-current");
   const serviceLink = hero.querySelector(".hero-service-link");
   const status = controls.querySelector(".hero-status");
   const first = media.querySelector("video");
@@ -122,13 +112,10 @@ function setupHero(hero, reducedMotion) {
   function updateToggle() {
     const motionEnabled = allowMotion();
     toggle.hidden = !motionEnabled;
-    if (banner) {
-      banner.dataset.motion = motionEnabled ? (paused ? "paused" : "running") : "off";
-    }
     toggle.textContent = paused ? "Play" : "Pause";
     toggle.setAttribute(
       "aria-label",
-      paused ? "Play slideshow and service banner" : "Pause slideshow and service banner",
+      paused ? "Play slideshow" : "Pause slideshow",
     );
   }
 
@@ -159,14 +146,10 @@ function setupHero(hero, reducedMotion) {
   function updateSlide(index, manual) {
     active = index;
     const { service, label: name } = dots[index].dataset;
-    const position = String(index + 1).padStart(2, "0");
     hero.dataset.activeService = service;
     dots.forEach((dot, i) =>
       dot.setAttribute("aria-pressed", String(i === index)),
     );
-    count.textContent = `${position} / 05`;
-    label.textContent = name;
-    mobileLabel.textContent = `${count.textContent} · ${name}`;
     serviceLink.href = `services/${service}/`;
     serviceLink.textContent = `Explore ${name}`;
     if (manual)
@@ -483,6 +466,41 @@ function setupEstimate(form) {
     service.value = requestedService;
   }
 
+  // With data-endpoint set, the form posts to that service. Empty keeps the email draft.
+  const endpoint = (form.dataset.endpoint || "").trim();
+  const submit = form.querySelector('[type="submit"]');
+  let sending = false;
+  if (endpoint.startsWith("https://")) {
+    form.classList.add("has-endpoint");
+    submit.textContent = "Send Request";
+  }
+
+  async function send(subject, body) {
+    sending = true;
+    submit.disabled = true;
+    status.textContent = "Sending your request…";
+    const data = new FormData(form);
+    data.set("subject", subject);
+    data.set("message", body);
+    try {
+      const response = await fetch(endpoint, {
+        method: "POST",
+        body: data,
+        headers: { Accept: "application/json" },
+        signal: AbortSignal.timeout(20000),
+      });
+      if (!response.ok) throw new Error(String(response.status));
+      form.reset();
+      status.textContent = "Thanks. Your request was sent.";
+    } catch {
+      status.textContent =
+        "That didn’t send. Your details are still here: use Copy Request, or call or text Lokal.";
+    } finally {
+      sending = false;
+      submit.disabled = false;
+    }
+  }
+
   function prepareRequest() {
     const fields = new FormData(form);
     const title = service.selectedOptions[0].text;
@@ -493,6 +511,7 @@ function setupEstimate(form) {
         `Name: ${fields.get("name").trim()}`,
         `Phone: ${fields.get("phone").trim()}`,
         `Email: ${optional("email")}`,
+        `Best way to reach: ${optional("reach")}`,
         `Address: ${optional("address")}`,
         `Service: ${title}`,
         `Insurance claim: ${optional("claim")}`,
@@ -526,6 +545,10 @@ function setupEstimate(form) {
     event.preventDefault();
     if (!checkTextFields()) return;
     const { subject, body } = prepareRequest();
+    if (form.classList.contains("has-endpoint")) {
+      if (!sending) send(subject, body);
+      return;
+    }
     status.textContent =
       "Send the draft from your email app. If it didn’t open, use Copy Request or call Lokal.";
     location.href = `${form.getAttribute("action")}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
@@ -552,7 +575,78 @@ function setupEstimate(form) {
   });
 }
 
+function setupFieldGuide(root) {
+  const index = root.querySelector(".fg-index");
+  const tabs = [...root.querySelectorAll(".fg-tab")];
+  const panels = tabs.map((tab) => root.querySelector(tab.getAttribute("href")));
+
+  let current = 0;
+  const pager = document.createElement("div");
+  pager.className = "fg-pager";
+  pager.innerHTML = `
+    <button type="button" aria-label="Previous example">←</button>
+    <span aria-live="polite" aria-atomic="true"></span>
+    <button type="button" aria-label="Next example">→</button>`;
+  index.after(pager);
+  pager.querySelectorAll("button").forEach((button, i) => {
+    button.addEventListener("click", () => {
+      select((current + (i ? 1 : -1) + tabs.length) % tabs.length);
+    });
+  });
+
+  function select(next, focus = false, updateHash = true) {
+    current = next;
+    const number = String(next + 1).padStart(2, "0");
+    const total = String(tabs.length).padStart(2, "0");
+    pager.querySelector("span").textContent =
+      `${number} / ${total}   ·   ${tabs[next].textContent.trim()}`;
+    tabs.forEach((tab, i) => {
+      const on = i === next;
+      tab.setAttribute("aria-selected", String(on));
+      tab.tabIndex = on ? 0 : -1;
+      panels[i].classList.toggle("is-active", on);
+    });
+    const tab = tabs[next];
+    if (updateHash) history.replaceState(null, "", tab.getAttribute("href"));
+    // Keep the chosen thumbnail in view on narrow screens without moving the page.
+    const box = tab.closest(".fg-group").getBoundingClientRect();
+    const frame = index.getBoundingClientRect();
+    if (box.left < frame.left || box.right > frame.right) {
+      index.scrollLeft += box.left - frame.left - 4;
+    }
+    if (focus) tab.focus({ preventScroll: true });
+  }
+
+  index.setAttribute("role", "tablist");
+  tabs.forEach((tab, i) => {
+    tab.setAttribute("role", "tab");
+    tab.setAttribute("aria-controls", panels[i].id);
+    panels[i].setAttribute("role", "tabpanel");
+    panels[i].setAttribute("aria-labelledby", tab.id);
+    panels[i].tabIndex = 0;
+    tab.addEventListener("click", (event) => {
+      event.preventDefault();
+      select(i);
+    });
+    tab.addEventListener("keydown", (event) => {
+      const keys = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 };
+      if (event.key === " ") {
+        event.preventDefault();
+        select(i);
+      }
+      if (!(event.key in keys)) return;
+      event.preventDefault();
+      select((keys[event.key] + tabs.length) % tabs.length, true);
+    });
+  });
+  root.classList.add("fg-enhanced");
+  const linked = tabs.findIndex((tab) => tab.getAttribute("href") === location.hash);
+  select(Math.max(linked, 0), false, false);
+}
+
 setupNavigation();
+const fieldGuide = document.querySelector(".fg");
+if (fieldGuide) setupFieldGuide(fieldGuide);
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const hero = document.querySelector(".hero");
 const feature = document.querySelector(".feature-loop");

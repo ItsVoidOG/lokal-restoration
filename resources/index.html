@@ -60,22 +60,27 @@
     <header class="site-header">
       <div class="shell header-inner">
         <a aria-label="Lokal Restoration home" class="brand" href="../"
-          ><img alt="Lokal Restoration" height="693" src="../assets/lokal-logo.svg" width="1400"
+          ><img alt="Lokal Restoration" height="693" src="../assets/lokal-logo-inverse.svg" width="1400"
         /></a>
         <nav aria-label="Main navigation" class="desktop-nav" id="nav">
           <a href="../about/">About</a>
           <details class="service-menu">
-            <summary>Services</summary>
-            <div class="service-menu-panel"><a href="../services/">All services</a><a href="../services/storm-damage/">Storm damage restoration</a><a href="../services/roofing/">Roofing</a><a href="../services/gutters/">Gutters</a><a href="../services/fencing/">Fencing</a><a href="../services/exteriors/">Exteriors</a><a href="../services/construction/">Construction</a></div>
+            <summary>Roofing</summary>
+            <div class="service-menu-panel"><a href="../services/roofing/">Roofing overview</a><a href="../services/roofing/repair/">Roof repair</a><a href="../services/roofing/replacement/">Roof replacement</a><a href="../services/roofing/materials/">Roofing materials</a><a href="../resources/roof-care/">Roof care and warning signs</a></div>
           </details>
+          <details class="service-menu">
+            <summary>Services</summary>
+            <div class="service-menu-panel"><a href="../services/">All services</a><a href="../services/storm-damage/">Storm damage restoration</a><a href="../services/gutters/">Gutters</a><a href="../services/fencing/">Fencing</a><a href="../services/exteriors/">Exteriors</a><a href="../services/construction/">Construction</a></div>
+          </details>
+          <a href="../services/storm-damage/" class="nav-storm">Storm Damage</a>
           <details class="service-menu" data-current>
-            <summary>Homeowner Help</summary>
+            <summary>Resources</summary>
             <div class="service-menu-panel"><a href="../resources/" aria-current="page">Homeowner resource center</a><a href="../resources/insurance-policy/">Understanding your policy</a><a href="../faq/">Frequently asked questions</a></div>
           </details>
-          <a href="../contact/">Contact</a><a class="mobile-call" href="tel:+14054134923">Call (405) 413-4923</a>
+          <a href="../contact/" class="nav-contact">Contact</a><a class="mobile-call" href="tel:+14054134923">Call (405) 413-4923</a><a class="mobile-call" href="sms:+14054134923">Text (405) 413-4923</a>
         </nav>
         <a class="header-phone" href="tel:+14054134923">(405) 413-4923</a
-        ><a class="button small header-cta" href="../contact/#estimate">Get an Estimate</a
+        ><a class="button small header-cta" href="../contact/?service=storm#estimate">Storm Assessment</a
         ><button aria-controls="nav" aria-expanded="false" aria-label="Open menu" class="menu-button" type="button">
           <span></span><span></span>
         </button>
@@ -85,10 +90,9 @@
       <section class="subhero photo-subhero" data-page="resources">
         <div class="shell">
           <p class="eyebrow">Homeowner help</p>
-          <h1>HOMEOWNER RESOURCE CENTER.</h1>
+          <h1>Homeowner resource center.</h1>
           <p>
-            Plain guidance for storm season: what to do after damage, how an
-            insurance claim usually moves and how to choose a contractor.
+            Plain guidance on looking after a roof, planning a replacement, choosing a contractor and dealing with storm damage.
           </p>
         </div>
         <div aria-hidden="true" class="subhero-media">
@@ -111,11 +115,40 @@
               <h2 id="guides-title">START HERE.</h2>
             </div>
             <p>
-              The information here is general. Your policy wording and your
-              insurance company decide what is covered.
+              Straight talk for homeowners, to make storm restoration and claims
+            easier to follow. Your policy wording and your insurance company
+            decide what is covered.
             </p>
           </div>
           <ul class="resource-index">
+            <li>
+              <a href="roof-care/"
+                ><strong>Roof care and warning signs</strong
+                ><span>Seasonal checks, signs of trouble and getting ready for storm season.</span
+                ><span aria-hidden="true" class="service-arrow">↗</span></a
+              >
+            </li>
+            <li>
+              <a href="../services/roofing/replacement/"
+                ><strong>Planning a roof replacement</strong
+                ><span>When to replace, what the estimate should include and how to prepare.</span
+                ><span aria-hidden="true" class="service-arrow">↗</span></a
+              >
+            </li>
+            <li>
+              <a href="../services/roofing/materials/"
+                ><strong>Roofing materials</strong
+                ><span>Three-tab, architectural and impact-resistant shingles compared.</span
+                ><span aria-hidden="true" class="service-arrow">↗</span></a
+              >
+            </li>
+            <li>
+              <a href="#contractor-title"
+                ><strong>Choosing a contractor</strong
+                ><span>What to ask for, and what to be careful with, whoever you hire.</span
+                ><span aria-hidden="true" class="service-arrow">↗</span></a
+              >
+            </li>
             <li>
               <a href="../services/storm-damage/#after-the-storm"
                 ><strong>After a storm</strong
@@ -126,7 +159,7 @@
             <li>
               <a href="insurance-policy/"
                 ><strong>Understanding your policy</strong
-                ><span>Deductibles, ACV and RCV, depreciation and the questions to ask your agent.</span
+                ><span>RCV, ACV, depreciation, roof age and the questions to ask your agent.</span
                 ><span aria-hidden="true" class="service-arrow">↗</span></a
               >
             </li>
@@ -176,7 +209,7 @@
                   <th role="rowheader" scope="row">After the storm</th>
                   <td role="cell" data-label="You">Stay safe, photograph damage from the ground and limit further damage.</td>
                   <td role="cell" data-label="Your insurance company">Explains how and when to report damage.</td>
-                  <td role="cell" data-label="Lokal">Inspects the property and records what we find.</td>
+                  <td role="cell" data-label="Lokal">Inspects and documents damage with photos, measurements and written findings.</td>
                 </tr>
                 <tr role="row">
                   <th role="rowheader" scope="row">Deciding to file</th>
@@ -188,7 +221,7 @@
                   <th role="rowheader" scope="row">Adjuster inspection</th>
                   <td role="cell" data-label="You">Schedule the visit and be there if you can.</td>
                   <td role="cell" data-label="Your insurance company">Inspects and writes its estimate, often called the scope of loss.</td>
-                  <td role="cell" data-label="Lokal">Can explain how our estimate compares with the insurer’s scope.</td>
+                  <td role="cell" data-label="Lokal">Can share our documentation and explain how our estimate compares with the insurer’s scope.</td>
                 </tr>
                 <tr role="row">
                   <th role="rowheader" scope="row">Decision and payment</th>
@@ -200,7 +233,7 @@
                   <th role="rowheader" scope="row">Repairs and close-out</th>
                   <td role="cell" data-label="You">Pay your deductible, approve the finished work and keep the final invoice.</td>
                   <td role="cell" data-label="Your insurance company">Under replacement cost policies, may release held-back depreciation once the work is done.</td>
-                  <td role="cell" data-label="Lokal">Completes the work and provides the final invoice.</td>
+                  <td role="cell" data-label="Lokal">Completes the work, checks it and provides the final invoice.</td>
                 </tr>
               </tbody>
             </table>
@@ -250,14 +283,14 @@
       <section class="cta">
         <div class="shell cta-inner">
           <div>
-            <p class="eyebrow">Still have questions</p>
+            <p class="eyebrow">No-cost storm assessment</p>
             <h2>TALK IT<br />THROUGH.</h2>
           </div>
           <div class="cta-copy">
-            <p>Questions about storm damage at your home? Call or send a request and we’ll talk through it.</p>
+            <p>Call or <a href="sms:+14054134923">text</a> for your no-cost storm assessment today. Tell us when the storm hit and what you’ve noticed.</p>
             <div class="cta-actions">
-              <a class="button dark" href="../contact/#estimate">Request an Estimate</a
-              ><a class="button secondary" href="tel:+14054134923"
+              <a class="button dark" href="../contact/#estimate">Request Assessment</a
+            ><a class="button secondary" href="tel:+14054134923"
                 ><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="1.8" width="18" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.6 3.6a2 2 0 0 1-.6 2.1L7.8 10.7a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.6.6a2 2 0 0 1 1.2 1.5Z"></path></svg
                 ><span>Call (405) 413-4923</span></a
               >
@@ -272,10 +305,14 @@
           <a aria-label="Lokal Restoration home" class="brand" href="../"
             ><img alt="Lokal Restoration" height="693" src="../assets/lokal-logo-inverse.svg" width="1400"
           /></a>
-          <p>Storm damage restoration, roofing and exterior work from Mustang, Oklahoma.</p>
+          <p>Storm damage restoration, roofing and exterior work from Mustang, Oklahoma. Call or <a href="sms:+14054134923">text</a> for a no-cost storm assessment.</p>
           <a class="footer-phone" href="tel:+14054134923">(405) 413-4923</a>
           <a href="mailto:JDtheROOFGUY@gmail.com">JDtheROOFGUY@gmail.com</a>
         </div>
+        <nav aria-label="Roofing">
+          <p class="eyebrow">Roofing</p>
+          <ul><li><a href="../services/roofing/">Roofing overview</a></li><li><a href="../services/roofing/repair/">Roof repair</a></li><li><a href="../services/roofing/replacement/">Roof replacement</a></li><li><a href="../services/roofing/materials/">Roofing materials</a></li><li><a href="../resources/roof-care/">Roof care and warning signs</a></li></ul>
+        </nav>
         <nav aria-label="Services">
           <p class="eyebrow">Services</p>
           <ul><li><a href="../services/storm-damage/">Storm damage restoration</a></li><li><a href="../services/roofing/">Roofing</a></li><li><a href="../services/gutters/">Gutters</a></li><li><a href="../services/fencing/">Fencing</a></li><li><a href="../services/exteriors/">Exteriors</a></li><li><a href="../services/construction/">Construction</a></li><li><a href="../services/">All services</a></li></ul>
@@ -297,7 +334,8 @@
       </div>
     </footer>
     <nav aria-label="Quick contact" class="action-bar">
-      <a href="tel:+14054134923"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="1.8" width="18" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.6 3.6a2 2 0 0 1-.6 2.1L7.8 10.7a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.6.6a2 2 0 0 1 1.2 1.5Z"></path></svg><span>Call Lokal</span></a
+      <a href="tel:+14054134923"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="1.8" width="18" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.6 3.6a2 2 0 0 1-.6 2.1L7.8 10.7a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.6.6a2 2 0 0 1 1.2 1.5Z"></path></svg><span>Call</span></a
+      ><a href="sms:+14054134923">Text</a
       ><a href="../contact/#estimate">Get an Estimate</a>
     </nav>
     <script defer src="../script.js"></script>

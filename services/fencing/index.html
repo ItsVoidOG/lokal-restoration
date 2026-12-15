@@ -115,22 +115,27 @@
     <header class="site-header">
       <div class="shell header-inner">
         <a aria-label="Lokal Restoration home" class="brand" href="../../"
-          ><img alt="Lokal Restoration" height="693" src="../../assets/lokal-logo.svg" width="1400"
+          ><img alt="Lokal Restoration" height="693" src="../../assets/lokal-logo-inverse.svg" width="1400"
         /></a>
         <nav aria-label="Main navigation" class="desktop-nav" id="nav">
           <a href="../../about/">About</a>
+          <details class="service-menu">
+            <summary>Roofing</summary>
+            <div class="service-menu-panel"><a href="../../services/roofing/">Roofing overview</a><a href="../../services/roofing/repair/">Roof repair</a><a href="../../services/roofing/replacement/">Roof replacement</a><a href="../../services/roofing/materials/">Roofing materials</a><a href="../../resources/roof-care/">Roof care and warning signs</a></div>
+          </details>
           <details class="service-menu" data-current>
             <summary>Services</summary>
-            <div class="service-menu-panel"><a href="../../services/">All services</a><a href="../../services/storm-damage/">Storm damage restoration</a><a href="../../services/roofing/">Roofing</a><a href="../../services/gutters/">Gutters</a><a href="../../services/fencing/" aria-current="page">Fencing</a><a href="../../services/exteriors/">Exteriors</a><a href="../../services/construction/">Construction</a></div>
+            <div class="service-menu-panel"><a href="../../services/">All services</a><a href="../../services/storm-damage/">Storm damage restoration</a><a href="../../services/gutters/">Gutters</a><a href="../../services/fencing/" aria-current="page">Fencing</a><a href="../../services/exteriors/">Exteriors</a><a href="../../services/construction/">Construction</a></div>
           </details>
+          <a href="../../services/storm-damage/" class="nav-storm">Storm Damage</a>
           <details class="service-menu">
-            <summary>Homeowner Help</summary>
+            <summary>Resources</summary>
             <div class="service-menu-panel"><a href="../../resources/">Homeowner resource center</a><a href="../../resources/insurance-policy/">Understanding your policy</a><a href="../../faq/">Frequently asked questions</a></div>
           </details>
-          <a href="../../contact/">Contact</a><a class="mobile-call" href="tel:+14054134923">Call (405) 413-4923</a>
+          <a href="../../contact/" class="nav-contact">Contact</a><a class="mobile-call" href="tel:+14054134923">Call (405) 413-4923</a><a class="mobile-call" href="sms:+14054134923">Text (405) 413-4923</a>
         </nav>
         <a class="header-phone" href="tel:+14054134923">(405) 413-4923</a
-        ><a class="button small header-cta" href="../../contact/#estimate">Get an Estimate</a
+        ><a class="button small header-cta" href="../../contact/?service=storm#estimate">Storm Assessment</a
         ><button aria-controls="nav" aria-expanded="false" aria-label="Open menu" class="menu-button" type="button">
           <span></span><span></span>
         </button>
@@ -140,7 +145,7 @@
       <section class="subhero photo-subhero" data-page="fencing">
         <div class="shell">
           <p class="eyebrow">Services · Mustang, Oklahoma</p>
-          <h1>FENCING.</h1>
+          <h1>Fencing.</h1>
           <p>Fence repair and replacement for homes in Mustang, Oklahoma.</p>
         </div>
         <div aria-hidden="true" class="subhero-media">
@@ -192,46 +197,46 @@
                 wind-damaged section each call for a different conversation
                 about layout and materials.
               </p>
+              <p><a class="button dark" href="../../contact/?service=fencing#estimate">Get a Fence Estimate</a></p>
             </div>
           </div>
         </div>
       </section>
-      <section
-        aria-labelledby="service-topics-title"
-        class="service-considerations"
-      >
+      <section class="section section-navy" aria-labelledby="service-topics-title">
         <div class="shell">
-          <div class="service-topics-header">
+          <h2 id="service-topics-title" class="table-title">Repair it or rebuild it?</h2>
+          <div class="versus">
             <div>
-              <h2 id="service-topics-title">Before you replace a fence</h2>
+              <h3>A repair usually makes sense</h3>
+              <ul class="ticks">
+                <li>A few boards or a rail are broken</li>
+                <li>One section came down and the rest stands firm</li>
+                <li>A gate sags but its posts are sound</li>
+              </ul>
             </div>
-            <p>
-              Take note of the fence line, gate locations and any areas with
-              uneven ground.
-            </p>
+            <div>
+              <h3>Replacement is worth pricing</h3>
+              <ul class="ticks">
+                <li>Posts are rotted or loose along the run</li>
+                <li>Damage is spread over several sections</li>
+                <li>The layout or height no longer suits the yard</li>
+              </ul>
+            </div>
           </div>
-          <div class="service-topics-grid">
-            <article class="service-topic">
-              <h3>Boards and posts</h3>
-              <p>
-                Loose boards can be a localized problem. Leaning posts may
-                affect an entire section.
-              </p>
-            </article>
-            <article class="service-topic">
-              <h3>Privacy and sightlines</h3>
-              <p>
-                Consider which parts of the yard need screening and where you
-                want to keep an open view.
-              </p>
-            </article>
-            <article class="service-topic">
-              <h3>Gates and access</h3>
-              <p>
-                Think about how people, pets and lawn equipment move through the
-                yard.
-              </p>
-            </article>
+        </div>
+      </section>
+      <section class="section section-white" aria-labelledby="plan-title">
+        <div class="shell split split-flip">
+          <figure class="split-photo"><img alt="Wooden fence panel blown flat on a lawn" decoding="async" loading="lazy" src="../../assets/media/field-fence-down.webp" width="1200" height="800" /><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Section_of_fence_1_blown_over_during_Hurricane_Irma,_Valdosta,_Georgia.jpg">Michael Rivera</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized.</figcaption></figure>
+          <div>
+            <h2 id="plan-title">Settle these before building.</h2>
+            <dl class="ledger">
+              <div><dt>Call 811</dt><dd>Contact OKIE811 before digging so buried utility lines can be marked. Allow a few business days.</dd></div>
+              <div><dt>Property line</dt><dd>Know where it is. A survey settles doubts before posts go in.</dd></div>
+              <div><dt>HOA and city rules</dt><dd>Height, material and placement may be restricted.</dd></div>
+              <div><dt>Gates</dt><dd>Plan for people, pets, mowers and trash bins.</dd></div>
+              <div><dt>Material</dt><dd>Wood, metal and vinyl differ in upkeep and cost. Ask which we can install.</dd></div>
+            </dl>
           </div>
         </div>
       </section>
@@ -262,7 +267,7 @@
       <section class="section section-white" aria-labelledby="service-faq-title">
         <div class="shell faq-layout">
           <div class="faq-aside">
-            <h2 id="service-faq-title">FENCING QUESTIONS</h2>
+            <h2 id="service-faq-title">Fencing questions</h2>
             <a class="plain-link" href="../../faq/">All questions</a>
           </div>
           <div class="faq-list">
@@ -295,7 +300,7 @@
           </div>
           <div class="cta-copy">
             <p>
-              Tell us what you have in mind for your fence or outdoor space.
+              Tell us what you have in mind for your fence or outdoor space. Expect local, code-compliant work with quality materials, backed by our satisfaction guarantee. Ask for warranty and guarantee terms in writing.
             </p>
             <div class="cta-actions">
               <a
@@ -328,10 +333,14 @@
           <a aria-label="Lokal Restoration home" class="brand" href="../../"
             ><img alt="Lokal Restoration" height="693" src="../../assets/lokal-logo-inverse.svg" width="1400"
           /></a>
-          <p>Storm damage restoration, roofing and exterior work from Mustang, Oklahoma.</p>
+          <p>Storm damage restoration, roofing and exterior work from Mustang, Oklahoma. Call or <a href="sms:+14054134923">text</a> for a no-cost storm assessment.</p>
           <a class="footer-phone" href="tel:+14054134923">(405) 413-4923</a>
           <a href="mailto:JDtheROOFGUY@gmail.com">JDtheROOFGUY@gmail.com</a>
         </div>
+        <nav aria-label="Roofing">
+          <p class="eyebrow">Roofing</p>
+          <ul><li><a href="../../services/roofing/">Roofing overview</a></li><li><a href="../../services/roofing/repair/">Roof repair</a></li><li><a href="../../services/roofing/replacement/">Roof replacement</a></li><li><a href="../../services/roofing/materials/">Roofing materials</a></li><li><a href="../../resources/roof-care/">Roof care and warning signs</a></li></ul>
+        </nav>
         <nav aria-label="Services">
           <p class="eyebrow">Services</p>
           <ul><li><a href="../../services/storm-damage/">Storm damage restoration</a></li><li><a href="../../services/roofing/">Roofing</a></li><li><a href="../../services/gutters/">Gutters</a></li><li><a href="../../services/fencing/" aria-current="page">Fencing</a></li><li><a href="../../services/exteriors/">Exteriors</a></li><li><a href="../../services/construction/">Construction</a></li><li><a href="../../services/">All services</a></li></ul>
@@ -353,7 +362,8 @@
       </div>
     </footer>
     <nav aria-label="Quick contact" class="action-bar">
-      <a href="tel:+14054134923"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="1.8" width="18" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.6 3.6a2 2 0 0 1-.6 2.1L7.8 10.7a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.6.6a2 2 0 0 1 1.2 1.5Z"></path></svg><span>Call Lokal</span></a
+      <a href="tel:+14054134923"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="1.8" width="18" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.6 3.6a2 2 0 0 1-.6 2.1L7.8 10.7a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.6.6a2 2 0 0 1 1.2 1.5Z"></path></svg><span>Call</span></a
+      ><a href="sms:+14054134923">Text</a
       ><a href="../../contact/#estimate">Get an Estimate</a>
     </nav>
     <script defer src="../../script.js"></script>

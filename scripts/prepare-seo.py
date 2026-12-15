@@ -12,6 +12,8 @@ ROOT = Path(__file__).resolve().parents[1]
 SERVICES = {
     "storm-damage": "Storm damage restoration",
     "roofing": "Roof repair and replacement",
+    "roofing/repair": "Roof repair",
+    "roofing/replacement": "Roof replacement",
     "gutters": "Gutter repair and replacement",
     "fencing": "Fence repair and replacement",
     "exteriors": "Exterior repairs and improvements",
@@ -21,9 +23,13 @@ PAGES = {
     "": "Home",
     "about/": "About",
     "services/": "Services",
-    **{f"services/{slug}/": slug.replace("-", " ").title() for slug in SERVICES},
+    **{f"services/{slug}/": slug.split("/")[-1].replace("-", " ").title() for slug in SERVICES},
+    "services/roofing/repair/": "Roof Repair",
+    "services/roofing/replacement/": "Roof Replacement",
+    "services/roofing/materials/": "Roofing Materials",
     "resources/": "Homeowner Resources",
     "resources/insurance-policy/": "Understanding Your Policy",
+    "resources/roof-care/": "Roof Care",
     "faq/": "FAQ",
     "contact/": "Contact",
 }
@@ -69,12 +75,12 @@ def breadcrumbs(base, route):
 def metadata(base, route):
     url = base + route
     company = business(base)
-    is_service = route.startswith("services/") and route.count("/") > 1
+    slug = route[len("services/"):].strip("/")
+    is_service = route.startswith("services/") and slug in SERVICES
     nodes = [company] if route in COMPANY_PAGES or is_service else []
     if route:
         nodes.append(breadcrumbs(base, route))
     if is_service:
-        slug = route.strip("/").split("/")[-1]
         nodes.append({
             "@type": "Service",
             "@id": url + "#service",

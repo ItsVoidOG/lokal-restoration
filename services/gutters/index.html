@@ -115,22 +115,27 @@
     <header class="site-header">
       <div class="shell header-inner">
         <a aria-label="Lokal Restoration home" class="brand" href="../../"
-          ><img alt="Lokal Restoration" height="693" src="../../assets/lokal-logo.svg" width="1400"
+          ><img alt="Lokal Restoration" height="693" src="../../assets/lokal-logo-inverse.svg" width="1400"
         /></a>
         <nav aria-label="Main navigation" class="desktop-nav" id="nav">
           <a href="../../about/">About</a>
+          <details class="service-menu">
+            <summary>Roofing</summary>
+            <div class="service-menu-panel"><a href="../../services/roofing/">Roofing overview</a><a href="../../services/roofing/repair/">Roof repair</a><a href="../../services/roofing/replacement/">Roof replacement</a><a href="../../services/roofing/materials/">Roofing materials</a><a href="../../resources/roof-care/">Roof care and warning signs</a></div>
+          </details>
           <details class="service-menu" data-current>
             <summary>Services</summary>
-            <div class="service-menu-panel"><a href="../../services/">All services</a><a href="../../services/storm-damage/">Storm damage restoration</a><a href="../../services/roofing/">Roofing</a><a href="../../services/gutters/" aria-current="page">Gutters</a><a href="../../services/fencing/">Fencing</a><a href="../../services/exteriors/">Exteriors</a><a href="../../services/construction/">Construction</a></div>
+            <div class="service-menu-panel"><a href="../../services/">All services</a><a href="../../services/storm-damage/">Storm damage restoration</a><a href="../../services/gutters/" aria-current="page">Gutters</a><a href="../../services/fencing/">Fencing</a><a href="../../services/exteriors/">Exteriors</a><a href="../../services/construction/">Construction</a></div>
           </details>
+          <a href="../../services/storm-damage/" class="nav-storm">Storm Damage</a>
           <details class="service-menu">
-            <summary>Homeowner Help</summary>
+            <summary>Resources</summary>
             <div class="service-menu-panel"><a href="../../resources/">Homeowner resource center</a><a href="../../resources/insurance-policy/">Understanding your policy</a><a href="../../faq/">Frequently asked questions</a></div>
           </details>
-          <a href="../../contact/">Contact</a><a class="mobile-call" href="tel:+14054134923">Call (405) 413-4923</a>
+          <a href="../../contact/" class="nav-contact">Contact</a><a class="mobile-call" href="tel:+14054134923">Call (405) 413-4923</a><a class="mobile-call" href="sms:+14054134923">Text (405) 413-4923</a>
         </nav>
         <a class="header-phone" href="tel:+14054134923">(405) 413-4923</a
-        ><a class="button small header-cta" href="../../contact/#estimate">Get an Estimate</a
+        ><a class="button small header-cta" href="../../contact/?service=storm#estimate">Storm Assessment</a
         ><button aria-controls="nav" aria-expanded="false" aria-label="Open menu" class="menu-button" type="button">
           <span></span><span></span>
         </button>
@@ -140,7 +145,7 @@
       <section class="subhero photo-subhero" data-page="gutters">
         <div class="shell">
           <p class="eyebrow">Services · Mustang, Oklahoma</p>
-          <h1>GUTTERS.</h1>
+          <h1>Gutters.</h1>
           <p>
             Gutter work and drainage planning for homes in Mustang, Oklahoma.
           </p>
@@ -194,44 +199,35 @@
                 house, the cause may be a blockage, a damaged section or a
                 downspout that needs a better outlet.
               </p>
+              <p><a class="button dark" href="../../contact/?service=gutters#estimate">Get a Gutter Estimate</a></p>
             </div>
           </div>
         </div>
       </section>
-      <section
-        aria-labelledby="service-topics-title"
-        class="service-considerations"
-      >
+      <section class="section section-navy" aria-labelledby="service-topics-title">
         <div class="shell">
-          <div class="service-topics-header">
-            <div>
-              <h2 id="service-topics-title">What to check during rain</h2>
-            </div>
-            <p>
-              Where the water goes during a downpour can help pinpoint the
-              issue. Describe what you observe from the ground.
-            </p>
+          <h2 id="service-topics-title" class="table-title">Read the overflow.</h2>
+          <div class="claim-table-wrap">
+            <table class="claim-table" role="table">
+              <caption>Common gutter problems, what usually causes them and how they are fixed</caption>
+              <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">What you see</th><th role="columnheader" scope="col">Likely cause</th><th role="columnheader" scope="col">Usual fix</th></tr></thead>
+              <tbody role="rowgroup"><tr role="row"><th role="rowheader" scope="row">Water sheeting over the edge</th><td role="cell" data-label="Likely cause">A clog, lost slope or too little capacity</td><td role="cell" data-label="Usual fix">Clear, re-pitch or resize the run</td></tr><tr role="row"><th role="rowheader" scope="row">Drips at corners and seams</th><td role="cell" data-label="Likely cause">Failed sealant or separated joints</td><td role="cell" data-label="Usual fix">Reseal or replace the joint</td></tr><tr role="row"><th role="rowheader" scope="row">Sagging or pulled-away runs</th><td role="cell" data-label="Likely cause">Loose hangers or soft fascia behind them</td><td role="cell" data-label="Usual fix">Re-hang, and repair the fascia first</td></tr><tr role="row"><th role="rowheader" scope="row">Pooling beside the house</th><td role="cell" data-label="Likely cause">Downspouts emptying too close</td><td role="cell" data-label="Usual fix">Extend or re-route the outlet</td></tr><tr role="row"><th role="rowheader" scope="row">Dents after hail</th><td role="cell" data-label="Likely cause">Impact damage, and a sign to check the roof</td><td role="cell" data-label="Usual fix">Replace the damaged section or run</td></tr></tbody>
+            </table>
           </div>
-          <div class="service-topics-grid">
-            <article class="service-topic">
-              <h3>Overflow at the roofline</h3>
-              <p>
-                Tell us which sections overflow and whether it happens in light
-                rain or only during downpours.
-              </p>
-            </article>
-            <article class="service-topic">
-              <h3>Leaking or sagging sections</h3>
-              <p>
-                Point out loose sections, dripping joints and visible damage.
-              </p>
-            </article>
-            <article class="service-topic">
-              <h3>Water near the foundation</h3>
-              <p>
-                Note where downspouts empty and where water tends to collect.
-              </p>
-            </article>
+        </div>
+      </section>
+      <section class="section section-white" aria-labelledby="choices-title">
+        <div class="shell split">
+          <figure class="split-photo"><img alt="Downspout running down red siding" decoding="async" loading="lazy" src="../../assets/media/gutters.webp" width="1100" height="734" srcset="../../assets/media/gutters-640.webp 640w, ../../assets/media/gutters.webp 1100w" sizes="(max-width: 800px) 92vw, 50vw" /></figure>
+          <div>
+            <h2 id="choices-title">Choices when you replace.</h2>
+            <dl class="ledger">
+              <div><dt>Seamless or sectional</dt><dd>Seamless runs are formed to length, with fewer joints to leak. Sectional pieces are joined on site.</dd></div>
+              <div><dt>Size</dt><dd>Five-inch is common on homes. Six-inch carries more water from large or steep roofs.</dd></div>
+              <div><dt>Guards</dt><dd>They reduce debris but don’t remove maintenance.</dd></div>
+              <div><dt>Downspouts</dt><dd>Number and placement matter as much as the gutter itself.</dd></div>
+            </dl>
+            <p>Ask which of these options we can supply for your home.</p>
           </div>
         </div>
       </section>
@@ -262,7 +258,7 @@
       <section class="section section-white" aria-labelledby="service-faq-title">
         <div class="shell faq-layout">
           <div class="faq-aside">
-            <h2 id="service-faq-title">GUTTERS QUESTIONS</h2>
+            <h2 id="service-faq-title">Gutters questions</h2>
             <a class="plain-link" href="../../faq/">All questions</a>
           </div>
           <div class="faq-list">
@@ -294,7 +290,7 @@
             <h2>LET’S GET<br />TO WORK.</h2>
           </div>
           <div class="cta-copy">
-            <p>Tell us about your gutter system and any drainage concerns.</p>
+            <p>Tell us about your gutter system and any drainage concerns. Expect local, code-compliant work with quality materials, backed by our satisfaction guarantee. Ask for warranty and guarantee terms in writing.</p>
             <div class="cta-actions">
               <a
                 class="button dark"
@@ -326,10 +322,14 @@
           <a aria-label="Lokal Restoration home" class="brand" href="../../"
             ><img alt="Lokal Restoration" height="693" src="../../assets/lokal-logo-inverse.svg" width="1400"
           /></a>
-          <p>Storm damage restoration, roofing and exterior work from Mustang, Oklahoma.</p>
+          <p>Storm damage restoration, roofing and exterior work from Mustang, Oklahoma. Call or <a href="sms:+14054134923">text</a> for a no-cost storm assessment.</p>
           <a class="footer-phone" href="tel:+14054134923">(405) 413-4923</a>
           <a href="mailto:JDtheROOFGUY@gmail.com">JDtheROOFGUY@gmail.com</a>
         </div>
+        <nav aria-label="Roofing">
+          <p class="eyebrow">Roofing</p>
+          <ul><li><a href="../../services/roofing/">Roofing overview</a></li><li><a href="../../services/roofing/repair/">Roof repair</a></li><li><a href="../../services/roofing/replacement/">Roof replacement</a></li><li><a href="../../services/roofing/materials/">Roofing materials</a></li><li><a href="../../resources/roof-care/">Roof care and warning signs</a></li></ul>
+        </nav>
         <nav aria-label="Services">
           <p class="eyebrow">Services</p>
           <ul><li><a href="../../services/storm-damage/">Storm damage restoration</a></li><li><a href="../../services/roofing/">Roofing</a></li><li><a href="../../services/gutters/" aria-current="page">Gutters</a></li><li><a href="../../services/fencing/">Fencing</a></li><li><a href="../../services/exteriors/">Exteriors</a></li><li><a href="../../services/construction/">Construction</a></li><li><a href="../../services/">All services</a></li></ul>
@@ -351,7 +351,8 @@
       </div>
     </footer>
     <nav aria-label="Quick contact" class="action-bar">
-      <a href="tel:+14054134923"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="1.8" width="18" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.6 3.6a2 2 0 0 1-.6 2.1L7.8 10.7a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.6.6a2 2 0 0 1 1.2 1.5Z"></path></svg><span>Call Lokal</span></a
+      <a href="tel:+14054134923"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="1.8" width="18" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.6 3.6a2 2 0 0 1-.6 2.1L7.8 10.7a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.6.6a2 2 0 0 1 1.2 1.5Z"></path></svg><span>Call</span></a
+      ><a href="sms:+14054134923">Text</a
       ><a href="../../contact/#estimate">Get an Estimate</a>
     </nav>
     <script defer src="../../script.js"></script>

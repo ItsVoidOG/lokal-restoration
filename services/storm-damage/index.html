@@ -104,22 +104,27 @@
     <header class="site-header">
       <div class="shell header-inner">
         <a aria-label="Lokal Restoration home" class="brand" href="../../"
-          ><img alt="Lokal Restoration" height="693" src="../../assets/lokal-logo.svg" width="1400"
+          ><img alt="Lokal Restoration" height="693" src="../../assets/lokal-logo-inverse.svg" width="1400"
         /></a>
         <nav aria-label="Main navigation" class="desktop-nav" id="nav">
           <a href="../../about/">About</a>
-          <details class="service-menu" data-current>
-            <summary>Services</summary>
-            <div class="service-menu-panel"><a href="../../services/">All services</a><a href="../../services/storm-damage/" aria-current="page">Storm damage restoration</a><a href="../../services/roofing/">Roofing</a><a href="../../services/gutters/">Gutters</a><a href="../../services/fencing/">Fencing</a><a href="../../services/exteriors/">Exteriors</a><a href="../../services/construction/">Construction</a></div>
+          <details class="service-menu">
+            <summary>Roofing</summary>
+            <div class="service-menu-panel"><a href="../../services/roofing/">Roofing overview</a><a href="../../services/roofing/repair/">Roof repair</a><a href="../../services/roofing/replacement/">Roof replacement</a><a href="../../services/roofing/materials/">Roofing materials</a><a href="../../resources/roof-care/">Roof care and warning signs</a></div>
           </details>
           <details class="service-menu">
-            <summary>Homeowner Help</summary>
+            <summary>Services</summary>
+            <div class="service-menu-panel"><a href="../../services/">All services</a><a href="../../services/storm-damage/" aria-current="page">Storm damage restoration</a><a href="../../services/gutters/">Gutters</a><a href="../../services/fencing/">Fencing</a><a href="../../services/exteriors/">Exteriors</a><a href="../../services/construction/">Construction</a></div>
+          </details>
+          <a href="../../services/storm-damage/" aria-current="page" class="nav-storm">Storm Damage</a>
+          <details class="service-menu">
+            <summary>Resources</summary>
             <div class="service-menu-panel"><a href="../../resources/">Homeowner resource center</a><a href="../../resources/insurance-policy/">Understanding your policy</a><a href="../../faq/">Frequently asked questions</a></div>
           </details>
-          <a href="../../contact/">Contact</a><a class="mobile-call" href="tel:+14054134923">Call (405) 413-4923</a>
+          <a href="../../contact/" class="nav-contact">Contact</a><a class="mobile-call" href="tel:+14054134923">Call (405) 413-4923</a><a class="mobile-call" href="sms:+14054134923">Text (405) 413-4923</a>
         </nav>
         <a class="header-phone" href="tel:+14054134923">(405) 413-4923</a
-        ><a class="button small header-cta" href="../../contact/#estimate">Get an Estimate</a
+        ><a class="button small header-cta" href="../../contact/?service=storm#estimate">Storm Assessment</a
         ><button aria-controls="nav" aria-expanded="false" aria-label="Open menu" class="menu-button" type="button">
           <span></span><span></span>
         </button>
@@ -129,10 +134,11 @@
       <section class="subhero photo-subhero" data-page="storm">
         <div class="shell">
           <p class="eyebrow">Services · Mustang, Oklahoma</p>
-          <h1>STORM DAMAGE RESTORATION.</h1>
+          <h1>Storm damage restoration.</h1>
           <p>
             Hail and wind damage to roofs, gutters, fences and exteriors,
-            inspected and repaired by one local contractor.
+            inspected and repaired by one local contractor. Call or text
+            for your no-cost storm assessment.
           </p>
         </div>
         <div aria-hidden="true" class="subhero-media">
@@ -161,8 +167,9 @@
               <p>
                 A hailstorm that bruises shingles can also dent gutters, split
                 fence boards and mark the siding. Lokal looks at the whole
-                exterior, explains what we find and gives you a written
-                estimate for the repairs.
+                exterior, photographs and measures what we find and gives you a written
+              estimate for the repairs. Our insurance-claim experience helps us
+              explain the process in plain terms.
               </p>
               <p>
                 If you decide to file an insurance claim, that decision and the
@@ -222,42 +229,128 @@
           </ol>
         </div>
       </section>
-      <section class="section" aria-labelledby="signs-title">
+      <section class="fg section" id="field-guide" aria-labelledby="fg-title">
         <div class="shell">
-          <div class="section-head">
-            <div>
-              <p class="eyebrow">Hail or wind</p>
-              <h2 id="signs-title">KNOW THE SIGNS.</h2>
-            </div>
-            <p>
-              Hail and wind damage look different. Many storms bring both. Here
-              is what each tends to leave behind.
-            </p>
+          <div class="fg-head">
+            <div><span class="folio">Storm damage field guide</span><h2 id="fg-title">Know what<br />to look for.</h2></div>
+            <p>What storms leave behind, in real photographs. <strong>Stay off the roof.</strong> Look from the ground and from inside.</p>
           </div>
-          <div class="signs-split">
-            <div>
-              <h3>Hail</h3>
-              <ul>
-                <li><strong>Shingles:</strong> dark spots, bruises or exposed mat where granules were knocked away.</li>
-                <li><strong>Roof metal:</strong> dents in vents, pipe boots, flashing and drip edge.</li>
-                <li><strong>Gutters and downspouts:</strong> dents, and heavy granule buildup at the outlets.</li>
-                <li><strong>Around the house:</strong> torn window screens, chipped paint and dings in siding or fence boards.</li>
-              </ul>
+          <div class="fg-index" aria-label="Damage examples">
+            <div class="fg-group" role="presentation" style="--n:3"><p class="fg-group-name" role="presentation">On the roof</p><div class="fg-thumbs" role="presentation"><a class="fg-tab" href="#fg-shingles" id="fg-tab-shingles"><img alt="" loading="lazy" decoding="async" width="360" height="240" src="../../assets/media/field-shingles-thumb.webp" /><span>Torn shingles</span></a><a class="fg-tab" href="#fg-puncture" id="fg-tab-puncture"><img alt="" loading="lazy" decoding="async" width="360" height="240" src="../../assets/media/field-puncture-thumb.webp" /><span>Punctures</span></a><a class="fg-tab" href="#fg-flashing" id="fg-tab-flashing"><img alt="" loading="lazy" decoding="async" width="360" height="240" src="../../assets/media/field-flashing-thumb.webp" /><span>Flashing</span></a></div></div>
+            <div class="fg-group" role="presentation" style="--n:3"><p class="fg-group-name" role="presentation">Around the house</p><div class="fg-thumbs" role="presentation"><a class="fg-tab" href="#fg-fence-hail" id="fg-tab-fence-hail"><img alt="" loading="lazy" decoding="async" width="360" height="240" src="../../assets/media/field-fence-hail-thumb.webp" /><span>Hail on wood</span></a><a class="fg-tab" href="#fg-fence-down" id="fg-tab-fence-down"><img alt="" loading="lazy" decoding="async" width="360" height="240" src="../../assets/media/field-fence-down-thumb.webp" /><span>Downed fence</span></a><a class="fg-tab" href="#fg-window" id="fg-tab-window"><img alt="" loading="lazy" decoding="async" width="360" height="240" src="../../assets/media/field-window-thumb.webp" /><span>Glass and screens</span></a></div></div>
+            <div class="fg-group fg-wear" role="presentation" style="--n:1"><p class="fg-group-name" role="presentation">Not a storm</p><div class="fg-thumbs" role="presentation"><a class="fg-tab" href="#fg-wear" id="fg-tab-wear"><img alt="" loading="lazy" decoding="async" width="360" height="240" src="../../assets/media/field-wear-thumb.webp" /><span>Age and wear</span></a></div></div>
             </div>
-            <div>
-              <h3>Wind</h3>
-              <ul>
-                <li><strong>Shingles:</strong> lifted, creased or missing tabs, often along edges and ridges.</li>
-                <li><strong>Flashing:</strong> loose or bent metal around chimneys, walls and vents.</li>
-                <li><strong>Gutters:</strong> runs pulled away from the fascia or sagging between hangers.</li>
-                <li><strong>Fences:</strong> leaning sections, snapped posts and boards blown out.</li>
-              </ul>
+          <div class="fg-panels">
+            <article class="fg-panel" id="fg-shingles">
+              <figure>
+                <img alt="Asphalt roof with several torn and missing shingle tabs" loading="lazy" decoding="async" width="1200" height="800" src="../../assets/media/field-shingles.webp" />
+                <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Damaged_shingles.jpg">Sandul1234</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized or cropped. Not a Lokal project.</figcaption>
+              </figure>
+              <div class="fg-notes">
+                <p class="fg-cause">Usually wind</p>
+                <h3>Torn, creased and missing shingles</h3>
+                <p>Tabs folded back, snapped or gone, leaving the layer beneath showing.</p>
+                <dl>
+                  <div><dt>Why it matters</dt><dd>Water can get under neighbouring shingles with the next rain.</dd></div>
+                  <div><dt>What to do</dt><dd>Photograph it from the ground and arrange an inspection soon.</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="fg-panel" id="fg-puncture">
+              <figure>
+                <img alt="Broken tree limb piercing an asphalt shingle roof" loading="lazy" decoding="async" width="1200" height="800" src="../../assets/media/field-puncture.webp" />
+                <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Branch_in_a_roof.jpg">Sandul1234</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized or cropped. Not a Lokal project.</figcaption>
+              </figure>
+              <div class="fg-notes">
+                <p class="fg-cause">Falling limbs and debris</p>
+                <h3>A limb through the roof</h3>
+                <p>Broken branches, gouged shingles or an opening into the deck.</p>
+                <dl>
+                  <div><dt>Why it matters</dt><dd>A puncture is an open path into the attic.</dd></div>
+                  <div><dt>What to do</dt><dd>Keep clear, protect what is inside and call. Leave removal to someone equipped for it.</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="fg-panel" id="fg-flashing">
+              <figure>
+                <img alt="Metal flashing peeled away where a tiled roof meets a brick wall" loading="lazy" decoding="async" width="1200" height="800" src="../../assets/media/field-flashing.webp" />
+                <figcaption>Photo: <a href="https://www.flickr.com/photos/40330676@N03/7761795418">DynaMickinAcocksGreen</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, resized or cropped. Not a Lokal project.</figcaption>
+              </figure>
+              <div class="fg-notes">
+                <p class="fg-cause">Wind, age or past repairs</p>
+                <h3>Flashing pulled open</h3>
+                <p>Metal lifted, bent or missing where the roof meets a wall or chimney.</p>
+                <dl>
+                  <div><dt>Why it matters</dt><dd>Many leaks start at these joints, not in the middle of the roof.</dd></div>
+                  <div><dt>What to do</dt><dd>Note any stains indoors nearby and have the joint checked.</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="fg-panel" id="fg-fence-hail">
+              <figure>
+                <img alt="Wooden fence with a punctured board and hail piled along its base" loading="lazy" decoding="async" width="1200" height="800" src="../../assets/media/field-fence-hail.webp" />
+                <figcaption>Photo: <a href="https://www.flickr.com/photos/13951072@N00/4280177962">bradleygee</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, resized or cropped. Not a Lokal project.</figcaption>
+              </figure>
+              <div class="fg-notes">
+                <p class="fg-cause">Hail</p>
+                <h3>Scarred and punctured boards</h3>
+                <p>Fresh pale marks, chipped finish, splits or holes, often on one side only.</p>
+                <dl>
+                  <div><dt>Why it matters</dt><dd>Hail hard enough to mark a fence may have hit the roof too.</dd></div>
+                  <div><dt>What to do</dt><dd>Photograph the side facing the storm and check the roof, gutters and screens.</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="fg-panel" id="fg-fence-down">
+              <figure>
+                <img alt="Section of wooden privacy fence lying flat on a lawn after high winds" loading="lazy" decoding="async" width="1200" height="800" src="../../assets/media/field-fence-down.webp" />
+                <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Section_of_fence_1_blown_over_during_Hurricane_Irma,_Valdosta,_Georgia.jpg">Michael Rivera</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized or cropped. Not a Lokal project.</figcaption>
+              </figure>
+              <div class="fg-notes">
+                <p class="fg-cause">Wind</p>
+                <h3>Panels blown down</h3>
+                <p>Whole sections laid flat, leaning posts or broken rails.</p>
+                <dl>
+                  <div><dt>Why it matters</dt><dd>Posts often fail at ground level, and standing panels nearby may be loose.</dd></div>
+                  <div><dt>What to do</dt><dd>Secure pets and gates, then have the posts checked along the run.</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="fg-panel" id="fg-window">
+              <figure>
+                <img alt="Upper-floor window with a large hole broken through the glass by hail" loading="lazy" decoding="async" width="1200" height="800" src="../../assets/media/field-window.webp" />
+                <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Hailstone-smashed_window_from_4_July_2010_hailstorm_(2nd_floor_of_west-facing_side_of_a_motel,_Limon,_eastern_Colorado,_USA).jpg">James St. John</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, resized or cropped. Not a Lokal project.</figcaption>
+              </figure>
+              <div class="fg-notes">
+                <p class="fg-cause">Hail</p>
+                <h3>Broken glass and torn screens</h3>
+                <p>Cracked panes, holes, torn screens or dented frames.</p>
+                <dl>
+                  <div><dt>Why it matters</dt><dd>It shows where the storm struck hardest, and lets water in.</dd></div>
+                  <div><dt>What to do</dt><dd>Cover the opening if you can do it safely, and include it in your photos.</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="fg-panel" id="fg-wear">
+              <figure>
+                <img alt="Old asphalt shingles crumbling and breaking apart from age" loading="lazy" decoding="async" width="1200" height="800" src="../../assets/media/field-wear.webp" />
+                <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Failure_of_asphalt_shingles_allowing_roof_leakage.JPG">Dale Mahalko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, resized or cropped. Not a Lokal project.</figcaption>
+              </figure>
+              <div class="fg-notes">
+                <p class="fg-cause">Time, not weather</p>
+                <h3>Wear that looks like damage</h3>
+                <p>Brittle, curled and crumbling shingles spread across a whole slope.</p>
+                <dl>
+                  <div><dt>Why it matters</dt><dd>Insurance policies generally don’t cover wear. It still needs attention before it leaks.</dd></div>
+                  <div><dt>What to do</dt><dd>Ask about repair or replacement. We’ll tell you when it isn’t storm damage.</dd></div>
+                </dl>
+              </div>
+            </article>
             </div>
+          <div class="fg-foot">
+            <p>Hail bruises on shingles, dented vents and dented gutters are hard to judge from the ground. We check for them up close.</p>
+            <div class="actions"><a class="button" href="../../contact/?service=storm#estimate">No-Cost Storm Assessment</a></div>
           </div>
-          <p class="section-note">
-            Interior signs matter too: new ceiling stains, damp attic insulation
-            or daylight through roof boards. Leaks can take weeks to show.
-          </p>
         </div>
       </section>
       <section class="section section-navy" aria-labelledby="role-title">
@@ -277,10 +370,11 @@
             <div class="role is-lokal">
               <h3>We do</h3>
               <ul>
-                <li>Inspect the roof and exterior and record what we find</li>
+                <li>Inspect the roof and exterior, with photos and measurements</li>
                 <li>Explain the damage in plain terms</li>
-                <li>Provide a written estimate for the repairs</li>
-                <li>Complete the work you approve</li>
+                <li>Put our findings, repair scope and estimate in writing</li>
+              <li>Share that documentation and discuss the scope with your adjuster when you ask</li>
+                <li>Complete the work you approve and check it before we finish</li>
               </ul>
             </div>
             <div class="role">
@@ -292,15 +386,18 @@
               </ul>
             </div>
             <div class="role">
-              <h3>You decide</h3>
+              <h3>You handle</h3>
               <ul>
                 <li>Whether to file a claim</li>
                 <li>Which repairs to approve</li>
                 <li>Who does the work</li>
+              <li>Reporting the claim on time and limiting further damage</li>
+              <li>Your deductible and any costs the policy doesn’t pay</li>
               </ul>
             </div>
           </div>
           <p class="section-note">
+            We don’t negotiate or adjust claims.
             <a class="plain-link" href="../../resources/">See the full claim roadmap</a>
           </p>
         </div>
@@ -335,10 +432,14 @@
       <section class="section" aria-labelledby="storm-faq-title">
         <div class="shell faq-layout">
           <div class="faq-aside">
-            <h2 id="storm-faq-title">STORM DAMAGE QUESTIONS</h2>
+            <h2 id="storm-faq-title">Storm damage questions</h2>
             <a class="plain-link" href="../../faq/">All questions</a>
           </div>
           <div class="faq-list">
+            <details>
+              <summary>Is the damage significant enough to file a claim?</summary>
+              <div class="faq-answer"><p>An inspection shows what was damaged. Compare our written findings and estimate with your deductible, ask your agent about your coverage and then decide. Don’t wait long: policies set reporting time limits.</p></div>
+            </details>
             <details>
               <summary>How soon after a storm should I have my roof checked?</summary>
               <div class="faq-answer"><p>As soon as it’s practical. Small openings can let water in during the next rain, and your policy may set a time limit for reporting damage.</p></div>
@@ -357,14 +458,14 @@
       <section class="cta">
         <div class="shell cta-inner">
           <div>
-            <p class="eyebrow">After the storm</p>
+            <p class="eyebrow">No-cost storm assessment</p>
             <h2>REPORT STORM<br />DAMAGE.</h2>
           </div>
           <div class="cta-copy">
-            <p>Tell us when the storm hit and what you’ve noticed. We’ll follow up to set up an inspection.</p>
+            <p>Call or <a href="sms:+14054134923">text</a> for your no-cost storm assessment today. Tell us when the storm hit and what you’ve noticed.</p>
             <div class="cta-actions">
-              <a class="button dark" href="../../contact/?service=storm#estimate">Request an Estimate</a
-              ><a class="button secondary" href="tel:+14054134923"
+              <a class="button dark" href="../../contact/?service=storm#estimate">Request Assessment</a
+            ><a class="button secondary" href="tel:+14054134923"
                 ><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="1.8" width="18" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.6 3.6a2 2 0 0 1-.6 2.1L7.8 10.7a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.6.6a2 2 0 0 1 1.2 1.5Z"></path></svg
                 ><span>Call (405) 413-4923</span></a
               >
@@ -379,10 +480,14 @@
           <a aria-label="Lokal Restoration home" class="brand" href="../../"
             ><img alt="Lokal Restoration" height="693" src="../../assets/lokal-logo-inverse.svg" width="1400"
           /></a>
-          <p>Storm damage restoration, roofing and exterior work from Mustang, Oklahoma.</p>
+          <p>Storm damage restoration, roofing and exterior work from Mustang, Oklahoma. Call or <a href="sms:+14054134923">text</a> for a no-cost storm assessment.</p>
           <a class="footer-phone" href="tel:+14054134923">(405) 413-4923</a>
           <a href="mailto:JDtheROOFGUY@gmail.com">JDtheROOFGUY@gmail.com</a>
         </div>
+        <nav aria-label="Roofing">
+          <p class="eyebrow">Roofing</p>
+          <ul><li><a href="../../services/roofing/">Roofing overview</a></li><li><a href="../../services/roofing/repair/">Roof repair</a></li><li><a href="../../services/roofing/replacement/">Roof replacement</a></li><li><a href="../../services/roofing/materials/">Roofing materials</a></li><li><a href="../../resources/roof-care/">Roof care and warning signs</a></li></ul>
+        </nav>
         <nav aria-label="Services">
           <p class="eyebrow">Services</p>
           <ul><li><a href="../../services/storm-damage/" aria-current="page">Storm damage restoration</a></li><li><a href="../../services/roofing/">Roofing</a></li><li><a href="../../services/gutters/">Gutters</a></li><li><a href="../../services/fencing/">Fencing</a></li><li><a href="../../services/exteriors/">Exteriors</a></li><li><a href="../../services/construction/">Construction</a></li><li><a href="../../services/">All services</a></li></ul>
@@ -404,7 +509,8 @@
       </div>
     </footer>
     <nav aria-label="Quick contact" class="action-bar">
-      <a href="tel:+14054134923"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="1.8" width="18" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.6 3.6a2 2 0 0 1-.6 2.1L7.8 10.7a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.6.6a2 2 0 0 1 1.2 1.5Z"></path></svg><span>Call Lokal</span></a
+      <a href="tel:+14054134923"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="1.8" width="18" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.6 3.6a2 2 0 0 1-.6 2.1L7.8 10.7a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.6.6a2 2 0 0 1 1.2 1.5Z"></path></svg><span>Call</span></a
+      ><a href="sms:+14054134923">Text</a
       ><a href="../../contact/#estimate">Get an Estimate</a>
     </nav>
     <script defer src="../../script.js"></script>

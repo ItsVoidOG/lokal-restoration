@@ -115,22 +115,27 @@
     <header class="site-header">
       <div class="shell header-inner">
         <a aria-label="Lokal Restoration home" class="brand" href="../../"
-          ><img alt="Lokal Restoration" height="693" src="../../assets/lokal-logo.svg" width="1400"
+          ><img alt="Lokal Restoration" height="693" src="../../assets/lokal-logo-inverse.svg" width="1400"
         /></a>
         <nav aria-label="Main navigation" class="desktop-nav" id="nav">
           <a href="../../about/">About</a>
           <details class="service-menu" data-current>
-            <summary>Services</summary>
-            <div class="service-menu-panel"><a href="../../services/">All services</a><a href="../../services/storm-damage/">Storm damage restoration</a><a href="../../services/roofing/" aria-current="page">Roofing</a><a href="../../services/gutters/">Gutters</a><a href="../../services/fencing/">Fencing</a><a href="../../services/exteriors/">Exteriors</a><a href="../../services/construction/">Construction</a></div>
+            <summary>Roofing</summary>
+            <div class="service-menu-panel"><a href="../../services/roofing/" aria-current="page">Roofing overview</a><a href="../../services/roofing/repair/">Roof repair</a><a href="../../services/roofing/replacement/">Roof replacement</a><a href="../../services/roofing/materials/">Roofing materials</a><a href="../../resources/roof-care/">Roof care and warning signs</a></div>
           </details>
           <details class="service-menu">
-            <summary>Homeowner Help</summary>
+            <summary>Services</summary>
+            <div class="service-menu-panel"><a href="../../services/">All services</a><a href="../../services/storm-damage/">Storm damage restoration</a><a href="../../services/gutters/">Gutters</a><a href="../../services/fencing/">Fencing</a><a href="../../services/exteriors/">Exteriors</a><a href="../../services/construction/">Construction</a></div>
+          </details>
+          <a href="../../services/storm-damage/" class="nav-storm">Storm Damage</a>
+          <details class="service-menu">
+            <summary>Resources</summary>
             <div class="service-menu-panel"><a href="../../resources/">Homeowner resource center</a><a href="../../resources/insurance-policy/">Understanding your policy</a><a href="../../faq/">Frequently asked questions</a></div>
           </details>
-          <a href="../../contact/">Contact</a><a class="mobile-call" href="tel:+14054134923">Call (405) 413-4923</a>
+          <a href="../../contact/" class="nav-contact">Contact</a><a class="mobile-call" href="tel:+14054134923">Call (405) 413-4923</a><a class="mobile-call" href="sms:+14054134923">Text (405) 413-4923</a>
         </nav>
         <a class="header-phone" href="tel:+14054134923">(405) 413-4923</a
-        ><a class="button small header-cta" href="../../contact/#estimate">Get an Estimate</a
+        ><a class="button small header-cta" href="../../contact/?service=storm#estimate">Storm Assessment</a
         ><button aria-controls="nav" aria-expanded="false" aria-label="Open menu" class="menu-button" type="button">
           <span></span><span></span>
         </button>
@@ -140,8 +145,8 @@
       <section class="subhero photo-subhero" data-page="roofing">
         <div class="shell">
           <p class="eyebrow">Services · Mustang, Oklahoma</p>
-          <h1>ROOFING.</h1>
-          <p>Roof repair and replacement in Mustang, Oklahoma.</p>
+          <h1>Roofing.</h1>
+          <p>Repair and replacement for Mustang homes, with the reasons and the scope in writing.</p>
         </div>
         <div aria-hidden="true" class="subhero-media">
           <img
@@ -159,119 +164,74 @@
           />
         </div>
       </section>
-      <section
-        aria-labelledby="service-intro-title"
-        class="service-introduction section"
-      >
+      <section class="section section-white" aria-labelledby="start-title">
         <div class="shell">
-          <a class="service-back" href="../"
-            ><span aria-hidden="true">←</span> All services</a
-          >
-          <div class="service-intro-grid">
-            <figure class="service-intro-photo">
-              <img
-                alt="Residential roof replacement in Weatherford"
-                decoding="async"
-                loading="lazy"
-                src="../../assets/media/roof-replacement.webp"
-                width="1100"
-                height="734"
-                srcset="
-                  ../../assets/media/roof-replacement-640.webp  640w,
-                  ../../assets/media/roof-replacement.webp     1100w
-                "
-                sizes="(max-width: 540px) 90vw, (max-width: 800px) 88vw, 48vw"
-              />
-            </figure>
-            <div class="service-intro-copy">
-              <p class="eyebrow">Roofing</p>
-              <h2 id="service-intro-title">Repair or replace your roof?</h2>
-              <p>
-                Isolated damage may call for a repair, while widespread wear or
-                recurring leaks can make replacement worth discussing. Tell us
-                when you first noticed the problem, where it shows up and
-                whether it followed recent hail or high winds.
-              </p>
-            </div>
+          <div class="section-head compact-head">
+            <h2 id="start-title">What does your<br />roof need?</h2>
+            <div><p>Start with the closest match. If you’re not sure, call and describe it.</p><a class="plain-link" href="tel:+14054134923">(405) 413-4923</a></div>
           </div>
+          <div class="choose">
+            <a href="repair/"><img alt="" decoding="async" loading="lazy" src="../../assets/media/roof-service-card.webp" width="1100" height="825" srcset="../../assets/media/roof-service-card-640.webp 640w, ../../assets/media/roof-service-card.webp 1100w" sizes="(max-width: 800px) 92vw, 50vw" /><h3>Repair</h3><p>A leak, a few damaged shingles or a failed joint on an otherwise sound roof.</p></a>
+            <a href="replacement/"><img alt="" decoding="async" loading="lazy" src="../../assets/media/roof-replacement.webp" width="1100" height="734" srcset="../../assets/media/roof-replacement-640.webp 640w, ../../assets/media/roof-replacement.webp 1100w" sizes="(max-width: 800px) 92vw, 50vw" /><h3>Replacement</h3><p>An ageing roof, recurring leaks or damage across several slopes.</p></a>
+            <a href="../storm-damage/"><img alt="" decoding="async" loading="lazy" src="../../assets/media/field-shingles.webp" width="1200" height="800" /><h3>Storm damage</h3><p>Hail or high wind came through. The assessment is no-cost.</p></a>
+          </div>
+          <p class="photo-note">Storm damage photo: <a href="https://commons.wikimedia.org/wiki/File:Damaged_shingles.jpg">Sandul1234</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized.</p>
         </div>
       </section>
-      <section
-        aria-labelledby="service-topics-title"
-        class="service-considerations"
-      >
-        <div class="shell">
-          <div class="service-topics-header">
-            <div>
-              <h2 id="service-topics-title">Signs your roof needs attention</h2>
-            </div>
-            <p>
-              If you can see the damage from the ground or safely take photos
-              from inside, include those details when you reach out.
-            </p>
-          </div>
-          <div class="service-topics-grid">
-            <article class="service-topic">
-              <h3>Leaks or water stains</h3>
-              <p>Note where stains appear and whether they grow after rain.</p>
-            </article>
-            <article class="service-topic">
-              <h3>Missing or lifted shingles</h3>
-              <p>Look for bare patches or shingle debris after high winds.</p>
-            </article>
-            <article class="service-topic">
-              <h3>An aging roof</h3>
-              <p>
-                Share the approximate age and any past repairs if you know them.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-      <section class="section" aria-labelledby="scope-title">
-        <div class="shell scope-grid">
+      <section class="section section-navy" id="roof-system" aria-labelledby="system-title">
+        <div class="shell ledger-grid">
           <div>
-            <h2 id="scope-title">Roof work we handle</h2>
-            <ul class="scope-list">
-              <li><strong>Leak repairs</strong><span>Tracing where water gets in and repairing the source</span></li>
-              <li><strong>Shingle repairs</strong><span>Replacing missing, lifted or damaged shingles</span></li>
-              <li><strong>Flashing and vents</strong><span>Resealing or replacing flashing, vents and pipe boots</span></li>
-              <li><strong>Storm damage</strong><span>Hail and wind repairs to shingles, flashing and vents</span></li>
-              <li><strong>Roof replacement</strong><span>When damage is widespread or the roof is worn out</span></li>
-              <li><strong>Replacement planning</strong><span>Talking through scope and timing before work starts</span></li>
-            </ul>
+            <h2 id="system-title">A roof is a system.</h2>
+            <p>Leaks usually start where parts meet. A good estimate accounts for every layer, not only the one you can see.</p>
+            <a class="plain-link" href="materials/">Compare shingle options</a>
           </div>
-          <aside class="aside-panel" aria-labelledby="aside-title">
-            <h3 id="aside-title">After hail or wind?</h3>
-            <p>Start with what to do after a storm and how insurance usually works for roof damage.</p>
-            <div class="aside-links">
-              <a href="../storm-damage/"><span>Storm damage restoration</span><span aria-hidden="true">↗</span></a>
-              <a href="../../resources/insurance-policy/"><span>Understanding your policy</span><span aria-hidden="true">↗</span></a>
-              <a href="../../faq/"><span>Frequently asked questions</span><span aria-hidden="true">↗</span></a>
-            </div>
-          </aside>
+          <ol class="layers">
+            <li style="--i:0"><strong>Ridge cap and exhaust vents</strong><span>Lets hot, damp attic air out at the highest point.</span></li>
+            <li style="--i:1"><strong>Shingles</strong><span>The surface that takes sun, hail and water.</span></li>
+            <li style="--i:2"><strong>Starter course and drip edge</strong><span>Secures the edges and steers water into the gutter.</span></li>
+            <li style="--i:3"><strong>Underlayment</strong><span>A second line of defence under the shingles.</span></li>
+            <li style="--i:4"><strong>Leak barrier</strong><span>Self-adhering membrane in valleys and around openings.</span></li>
+            <li style="--i:5"><strong>Flashing and pipe boots</strong><span>Seals the joints at walls, chimneys and vents.</span></li>
+            <li style="--i:6"><strong>Decking</strong><span>The boards everything is fastened to.</span></li>
+            <li style="--i:7"><strong>Intake ventilation</strong><span>Draws cooler air in at the soffits.</span></li>
+            </ol>
         </div>
       </section>
-      <section class="section section-white" aria-labelledby="service-faq-title">
+      <section class="section" aria-labelledby="hire-title">
+        <div class="shell split split-flip">
+          <figure class="split-photo"><img alt="Roofer working along a shingle course" decoding="async" loading="lazy" src="../../assets/media/roof-detail.webp" width="619" height="1100" /></figure>
+          <div>
+            <h2 id="hire-title">What you can expect from us.</h2>
+            <dl class="ledger">
+              <div><dt>Findings you can see</dt><dd>Photos, measurements and a written estimate.</dd></div>
+              <div><dt>A straight recommendation</dt><dd>Including when something can wait.</dd></div>
+              <div><dt>Work you approve</dt><dd>Scope agreed before anything starts.</dd></div>
+              <div><dt>A finished-job check</dt><dd>We go over the work with you.</dd></div>
+            </dl>
+            <p><a class="plain-link" href="../../resources/roof-care/">Roof care and warning signs</a></p>
+          </div>
+        </div>
+      </section>
+      <section class="section section-white" aria-labelledby="page-faq-title">
         <div class="shell faq-layout">
           <div class="faq-aside">
-            <h2 id="service-faq-title">ROOFING QUESTIONS</h2>
+            <h2 id="page-faq-title">Roofing questions</h2>
             <a class="plain-link" href="../../faq/">All questions</a>
           </div>
           <div class="faq-list">
             <details>
               <summary>How do I know if my roof needs replacing?</summary>
-              <div class="faq-answer"><p>Widespread damage, a roof near the end of its life or leaks that keep coming back usually point toward replacement. Isolated damage can often be repaired. We’ll explain what we find and what we recommend.</p></div>
+              <div class="faq-answer"><p>Widespread damage, an ageing roof or leaks that keep returning usually point that way. <a href="replacement/">See the signs</a>.</p></div>
             </details>
             <details>
               <summary>Does insurance cover roof replacement?</summary>
-              <div class="faq-answer"><p>Your insurance company decides. Policies generally cover sudden damage from hail or wind, not wear and tear, and your deductible and roof valuation affect what you receive. See <a href="../../resources/insurance-policy/">understanding your policy</a>.</p></div>
+              <div class="faq-answer"><p>Your insurance company decides. Policies generally cover sudden hail or wind damage, not wear. See <a href="../../resources/insurance-policy/">understanding your policy</a>.</p></div>
             </details>
             <details>
               <summary>What should I tell you when I call?</summary>
-              <div class="faq-answer"><p>When you first noticed the problem, where it shows up, whether it followed hail or high winds, and the roof’s approximate age if you know it.</p></div>
+              <div class="faq-answer"><p>When you first noticed the problem, where it shows up, whether it followed a storm and the roof’s age if you know it.</p></div>
             </details>
-          </div>
+            </div>
         </div>
       </section>
       <nav aria-label="Other services" class="related-services">
@@ -288,8 +248,7 @@
           </div>
           <div class="cta-copy">
             <p>
-              Tell us what is happening with your roof so we can discuss the
-              next step.
+              Tell us what is happening with your roof. Expect local, code-compliant work with quality materials, backed by our satisfaction guarantee. Ask for warranty and guarantee terms in writing.
             </p>
             <div class="cta-actions">
               <a
@@ -322,10 +281,14 @@
           <a aria-label="Lokal Restoration home" class="brand" href="../../"
             ><img alt="Lokal Restoration" height="693" src="../../assets/lokal-logo-inverse.svg" width="1400"
           /></a>
-          <p>Storm damage restoration, roofing and exterior work from Mustang, Oklahoma.</p>
+          <p>Storm damage restoration, roofing and exterior work from Mustang, Oklahoma. Call or <a href="sms:+14054134923">text</a> for a no-cost storm assessment.</p>
           <a class="footer-phone" href="tel:+14054134923">(405) 413-4923</a>
           <a href="mailto:JDtheROOFGUY@gmail.com">JDtheROOFGUY@gmail.com</a>
         </div>
+        <nav aria-label="Roofing">
+          <p class="eyebrow">Roofing</p>
+          <ul><li><a href="../../services/roofing/" aria-current="page">Roofing overview</a></li><li><a href="../../services/roofing/repair/">Roof repair</a></li><li><a href="../../services/roofing/replacement/">Roof replacement</a></li><li><a href="../../services/roofing/materials/">Roofing materials</a></li><li><a href="../../resources/roof-care/">Roof care and warning signs</a></li></ul>
+        </nav>
         <nav aria-label="Services">
           <p class="eyebrow">Services</p>
           <ul><li><a href="../../services/storm-damage/">Storm damage restoration</a></li><li><a href="../../services/roofing/" aria-current="page">Roofing</a></li><li><a href="../../services/gutters/">Gutters</a></li><li><a href="../../services/fencing/">Fencing</a></li><li><a href="../../services/exteriors/">Exteriors</a></li><li><a href="../../services/construction/">Construction</a></li><li><a href="../../services/">All services</a></li></ul>
@@ -347,7 +310,8 @@
       </div>
     </footer>
     <nav aria-label="Quick contact" class="action-bar">
-      <a href="tel:+14054134923"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="1.8" width="18" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.6 3.6a2 2 0 0 1-.6 2.1L7.8 10.7a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.6.6a2 2 0 0 1 1.2 1.5Z"></path></svg><span>Call Lokal</span></a
+      <a href="tel:+14054134923"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="1.8" width="18" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.6 3.6a2 2 0 0 1-.6 2.1L7.8 10.7a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.6.6a2 2 0 0 1 1.2 1.5Z"></path></svg><span>Call</span></a
+      ><a href="sms:+14054134923">Text</a
       ><a href="../../contact/#estimate">Get an Estimate</a>
     </nav>
     <script defer src="../../script.js"></script>

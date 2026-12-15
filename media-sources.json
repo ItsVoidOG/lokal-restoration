@@ -61,7 +61,7 @@
       "file": "assets/media/construction.webp",
       "source": "https://www.pexels.com/photo/wooden-house-framing-under-construction-in-texas-33404353/",
       "alt": "Wood framing at a residential construction site in Texas",
-      "page": "index.html",
+      "page": "index.html, services/construction/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
@@ -101,7 +101,7 @@
       "file": "assets/media/drainage.webp",
       "source": "https://www.pexels.com/photo/water-drops-in-gutter-20113440/",
       "alt": "Water dripping from the end of a gutter",
-      "page": "services/gutters/index.html",
+      "page": "resources/roof-care/index.html, services/gutters/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
@@ -150,7 +150,7 @@
       "file": "assets/media/exteriors.webp",
       "source": "https://www.pexels.com/photo/facade-of-a-house-5587932/",
       "alt": "Traditional American house exterior",
-      "page": "index.html",
+      "page": "index.html, services/exteriors/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
@@ -254,7 +254,7 @@
       "file": "assets/media/gutter-care.webp",
       "source": "https://unsplash.com/photos/a-close-up-of-a-rain-gutter-on-a-roof-ZzZouwiQWV0",
       "alt": "Close view of a residential roof and rain gutter",
-      "page": "services/gutters/index.html, services/storm-damage/index.html, services/index.html",
+      "page": "services/gutters/index.html, services/index.html, services/storm-damage/index.html",
       "license": "https://unsplash.com/license",
       "license_name": "Unsplash License",
       "transforms": "Resized and converted to WebP",
@@ -280,7 +280,7 @@
       "file": "assets/media/gutters.webp",
       "source": "https://www.pexels.com/photo/rain-gutter-on-a-wall-25907259/",
       "alt": "Downspout mounted on red siding",
-      "page": "services/index.html",
+      "page": "services/gutters/index.html, services/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
@@ -328,7 +328,7 @@
       "url": "https://videos.pexels.com/video-files/17170560/17170560-hd_1920_1080_30fps.mp4",
       "file": "assets/media/hero-exteriors-poster.webp",
       "source": "https://www.pexels.com/video/drone-house-in-the-suburbs-17170560/",
-      "page": "index.html, services/storm-damage/index.html (page hero)",
+      "page": "index.html, services/storm-damage/index.html",
       "alt": "Illustrative frame from the exteriors hero footage",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
@@ -408,7 +408,7 @@
       "file": "assets/media/roof-detail.webp",
       "source": "https://www.pexels.com/photo/construction-worker-laying-asphalt-shingles-38781381/",
       "alt": "Roofer working along a shingle course",
-      "page": "index.html",
+      "page": "services/roofing/index.html, services/roofing/repair/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP"
@@ -418,7 +418,7 @@
       "file": "assets/media/roof-feature.webp",
       "source": "https://www.pexels.com/video/a-hard-working-man-2675565/",
       "alt": "Roofer working on a residential roof",
-      "page": "index.html",
+      "page": "index.html, services/roofing/index.html, services/roofing/repair/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "derived_from": "roof-motion",
@@ -432,7 +432,7 @@
       "file": "assets/media/roof-hero.webp",
       "source": "https://www.pexels.com/photo/roofer-installing-shingles-on-a-sunny-day-38028508/",
       "alt": "Roofer installing shingles in Texas",
-      "page": "services/roofing/index.html",
+      "page": "services/roofing/index.html, services/roofing/materials/index.html, services/roofing/replacement/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
@@ -455,7 +455,7 @@
       "file": "assets/media/roof-replacement.webp",
       "source": "https://www.pexels.com/photo/historic-home-roof-replacement-in-weatherford-33501308/",
       "alt": "Residential roof replacement in Weatherford",
-      "page": "services/roofing/index.html",
+      "page": "index.html, services/roofing/index.html, services/roofing/replacement/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
@@ -468,7 +468,7 @@
       "file": "assets/media/roof-service-card.webp",
       "source": "https://www.pexels.com/photo/handyman-putting-roof-tiles-on-roof-9431615/",
       "alt": "Worker installing roofing materials",
-      "page": "services/index.html",
+      "page": "services/index.html, services/roofing/materials/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
@@ -481,13 +481,104 @@
       "file": "assets/media/services-hero.webp",
       "source": "https://www.pexels.com/photo/modern-suburban-two-story-home-with-garage-36777845/",
       "alt": "Suburban house with gabled roof, garage, siding and landscaped yard",
-      "page": "services/index.html, resources/index.html",
+      "page": "resources/index.html, services/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
       "variants": [
         "assets/media/services-hero-780.webp"
       ]
+    },
+    "field-shingles": {
+      "file": "assets/media/field-shingles.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Damaged_shingles.jpg",
+      "author": "Sandul1234",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license_name": "CC BY-SA 4.0",
+      "alt": "Torn and missing asphalt shingle tabs",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/field-shingles-thumb.webp"
+      ],
+      "page": "index.html, services/roofing/index.html, services/storm-damage/index.html"
+    },
+    "field-puncture": {
+      "file": "assets/media/field-puncture.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Branch_in_a_roof.jpg",
+      "author": "Sandul1234",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license_name": "CC BY-SA 4.0",
+      "alt": "Tree limb piercing a shingle roof",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/field-puncture-thumb.webp"
+      ],
+      "page": "index.html, services/storm-damage/index.html"
+    },
+    "field-wear": {
+      "file": "assets/media/field-wear.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Failure_of_asphalt_shingles_allowing_roof_leakage.JPG",
+      "author": "Dale Mahalko (DMahalko)",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "license_name": "CC BY-SA 3.0",
+      "alt": "Age-worn crumbling shingles",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/field-wear-thumb.webp"
+      ],
+      "page": "index.html, resources/roof-care/index.html, services/storm-damage/index.html"
+    },
+    "field-fence-down": {
+      "file": "assets/media/field-fence-down.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Section_of_fence_1_blown_over_during_Hurricane_Irma,_Valdosta,_Georgia.jpg",
+      "author": "Michael Rivera",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license_name": "CC BY-SA 4.0",
+      "alt": "Fence panel blown flat",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/field-fence-down-thumb.webp"
+      ],
+      "page": "index.html, services/fencing/index.html, services/storm-damage/index.html"
+    },
+    "field-window": {
+      "file": "assets/media/field-window.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hailstone-smashed_window_from_4_July_2010_hailstorm_(2nd_floor_of_west-facing_side_of_a_motel,_Limon,_eastern_Colorado,_USA).jpg",
+      "author": "James St. John",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_name": "CC BY 2.0",
+      "alt": "Window broken by hail",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/field-window-thumb.webp"
+      ],
+      "page": "index.html, services/storm-damage/index.html"
+    },
+    "field-flashing": {
+      "file": "assets/media/field-flashing.webp",
+      "source": "https://www.flickr.com/photos/40330676@N03/7761795418",
+      "author": "DynaMickinAcocksGreen",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_name": "CC BY 2.0",
+      "alt": "Flashing pulled open beside a chimney wall",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/field-flashing-thumb.webp"
+      ],
+      "page": "index.html, services/storm-damage/index.html"
+    },
+    "field-fence-hail": {
+      "file": "assets/media/field-fence-hail.webp",
+      "source": "https://www.flickr.com/photos/13951072@N00/4280177962",
+      "author": "bradleygee",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_name": "CC BY 2.0",
+      "alt": "Punctured fence board with hail on the ground",
+      "transforms": "Cropped to 3:2, resized and converted to WebP; creator watermark retained",
+      "variants": [
+        "assets/media/field-fence-hail-thumb.webp"
+      ],
+      "page": "index.html, services/storm-damage/index.html"
     }
   }
 }

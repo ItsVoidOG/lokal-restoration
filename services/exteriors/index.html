@@ -116,22 +116,27 @@
     <header class="site-header">
       <div class="shell header-inner">
         <a aria-label="Lokal Restoration home" class="brand" href="../../"
-          ><img alt="Lokal Restoration" height="693" src="../../assets/lokal-logo.svg" width="1400"
+          ><img alt="Lokal Restoration" height="693" src="../../assets/lokal-logo-inverse.svg" width="1400"
         /></a>
         <nav aria-label="Main navigation" class="desktop-nav" id="nav">
           <a href="../../about/">About</a>
+          <details class="service-menu">
+            <summary>Roofing</summary>
+            <div class="service-menu-panel"><a href="../../services/roofing/">Roofing overview</a><a href="../../services/roofing/repair/">Roof repair</a><a href="../../services/roofing/replacement/">Roof replacement</a><a href="../../services/roofing/materials/">Roofing materials</a><a href="../../resources/roof-care/">Roof care and warning signs</a></div>
+          </details>
           <details class="service-menu" data-current>
             <summary>Services</summary>
-            <div class="service-menu-panel"><a href="../../services/">All services</a><a href="../../services/storm-damage/">Storm damage restoration</a><a href="../../services/roofing/">Roofing</a><a href="../../services/gutters/">Gutters</a><a href="../../services/fencing/">Fencing</a><a href="../../services/exteriors/" aria-current="page">Exteriors</a><a href="../../services/construction/">Construction</a></div>
+            <div class="service-menu-panel"><a href="../../services/">All services</a><a href="../../services/storm-damage/">Storm damage restoration</a><a href="../../services/gutters/">Gutters</a><a href="../../services/fencing/">Fencing</a><a href="../../services/exteriors/" aria-current="page">Exteriors</a><a href="../../services/construction/">Construction</a></div>
           </details>
+          <a href="../../services/storm-damage/" class="nav-storm">Storm Damage</a>
           <details class="service-menu">
-            <summary>Homeowner Help</summary>
+            <summary>Resources</summary>
             <div class="service-menu-panel"><a href="../../resources/">Homeowner resource center</a><a href="../../resources/insurance-policy/">Understanding your policy</a><a href="../../faq/">Frequently asked questions</a></div>
           </details>
-          <a href="../../contact/">Contact</a><a class="mobile-call" href="tel:+14054134923">Call (405) 413-4923</a>
+          <a href="../../contact/" class="nav-contact">Contact</a><a class="mobile-call" href="tel:+14054134923">Call (405) 413-4923</a><a class="mobile-call" href="sms:+14054134923">Text (405) 413-4923</a>
         </nav>
         <a class="header-phone" href="tel:+14054134923">(405) 413-4923</a
-        ><a class="button small header-cta" href="../../contact/#estimate">Get an Estimate</a
+        ><a class="button small header-cta" href="../../contact/?service=storm#estimate">Storm Assessment</a
         ><button aria-controls="nav" aria-expanded="false" aria-label="Open menu" class="menu-button" type="button">
           <span></span><span></span>
         </button>
@@ -141,8 +146,8 @@
       <section class="subhero photo-subhero" data-page="exteriors">
         <div class="shell">
           <p class="eyebrow">Services · Mustang, Oklahoma</p>
-          <h1>EXTERIORS.</h1>
-          <p>Exterior home repairs and improvements in Mustang, Oklahoma.</p>
+          <h1>Exteriors.</h1>
+          <p>Trim, fascia, soffit and weather-worn surfaces: the parts a storm marks besides the roof.</p>
         </div>
         <div aria-hidden="true" class="subhero-media">
           <img
@@ -195,46 +200,25 @@
                 update and describe how they meet the roofline, windows or other
                 exterior surfaces.
               </p>
+              <p><a class="button dark" href="../../contact/?service=exteriors#estimate">Get an Exterior Estimate</a></p>
             </div>
           </div>
         </div>
       </section>
-      <section
-        aria-labelledby="service-topics-title"
-        class="service-considerations"
-      >
-        <div class="shell">
-          <div class="service-topics-header">
-            <div>
-              <h2 id="service-topics-title">What to look for outside</h2>
-            </div>
-            <p>
-              Tell us where the issue is and how long you have noticed it, or
-              share which part of the exterior you want to update.
-            </p>
-          </div>
-          <div class="service-topics-grid">
-            <article class="service-topic">
-              <h3>Visible wear</h3>
-              <p>
-                Look for loose trim, cracks and areas where exterior finishes
-                have deteriorated.
-              </p>
-            </article>
-            <article class="service-topic">
-              <h3>Storm damage</h3>
-              <p>
-                Point out exterior areas affected by hail or high winds and when
-                the damage occurred.
-              </p>
-            </article>
-            <article class="service-topic">
-              <h3>Planned improvements</h3>
-              <p>
-                Share the materials or features you want to keep and what you
-                would like to change.
-              </p>
-            </article>
+      <section class="section section-navy" aria-labelledby="service-topics-title">
+        <div class="shell split">
+          <figure class="split-photo"><img alt="Front of a painted two-storey house with a porch and fence" decoding="async" loading="lazy" src="../../assets/media/exteriors.webp" width="1100" height="734" srcset="../../assets/media/exteriors-640.webp 640w, ../../assets/media/exteriors.webp 1100w" sizes="(max-width: 800px) 92vw, 50vw" /></figure>
+          <div>
+            <h2 id="service-topics-title">Walk around, top to bottom.</h2>
+            <p>Everything outside your walls that isn’t roof, gutter or fence. One slow lap usually finds what needs attention.</p>
+            <ol class="numbered">
+              <li><strong>Fascia</strong><span>The board behind the gutter. Look for peeling paint, stains and soft spots.</span></li>
+            <li><strong>Soffit</strong><span>The underside of the eaves. Check for gaps, sagging panels and blocked vents.</span></li>
+            <li><strong>Trim and corners</strong><span>Splits, rot, open joints and pieces pulling away.</span></li>
+            <li><strong>Window and door surrounds</strong><span>Failed caulk, dented wraps and water marks below the sill.</span></li>
+            <li><strong>Painted surfaces</strong><span>Hail chips look sudden and clustered. Fading and peeling build slowly.</span></li>
+            <li><strong>Siding</strong><span>Cracks, holes and loose panels. Ask us whether your siding type is something we repair.</span></li>
+            </ol>
           </div>
         </div>
       </section>
@@ -265,7 +249,7 @@
       <section class="section section-white" aria-labelledby="service-faq-title">
         <div class="shell faq-layout">
           <div class="faq-aside">
-            <h2 id="service-faq-title">EXTERIORS QUESTIONS</h2>
+            <h2 id="service-faq-title">Exteriors questions</h2>
             <a class="plain-link" href="../../faq/">All questions</a>
           </div>
           <div class="faq-list">
@@ -297,7 +281,7 @@
             <h2>LET’S GET<br />TO WORK.</h2>
           </div>
           <div class="cta-copy">
-            <p>Tell us which exterior areas you want to repair or improve.</p>
+            <p>Tell us which exterior areas you want to repair or improve. Expect local, code-compliant work with quality materials, backed by our satisfaction guarantee. Ask for warranty and guarantee terms in writing.</p>
             <div class="cta-actions">
               <a
                 class="button dark"
@@ -329,10 +313,14 @@
           <a aria-label="Lokal Restoration home" class="brand" href="../../"
             ><img alt="Lokal Restoration" height="693" src="../../assets/lokal-logo-inverse.svg" width="1400"
           /></a>
-          <p>Storm damage restoration, roofing and exterior work from Mustang, Oklahoma.</p>
+          <p>Storm damage restoration, roofing and exterior work from Mustang, Oklahoma. Call or <a href="sms:+14054134923">text</a> for a no-cost storm assessment.</p>
           <a class="footer-phone" href="tel:+14054134923">(405) 413-4923</a>
           <a href="mailto:JDtheROOFGUY@gmail.com">JDtheROOFGUY@gmail.com</a>
         </div>
+        <nav aria-label="Roofing">
+          <p class="eyebrow">Roofing</p>
+          <ul><li><a href="../../services/roofing/">Roofing overview</a></li><li><a href="../../services/roofing/repair/">Roof repair</a></li><li><a href="../../services/roofing/replacement/">Roof replacement</a></li><li><a href="../../services/roofing/materials/">Roofing materials</a></li><li><a href="../../resources/roof-care/">Roof care and warning signs</a></li></ul>
+        </nav>
         <nav aria-label="Services">
           <p class="eyebrow">Services</p>
           <ul><li><a href="../../services/storm-damage/">Storm damage restoration</a></li><li><a href="../../services/roofing/">Roofing</a></li><li><a href="../../services/gutters/">Gutters</a></li><li><a href="../../services/fencing/">Fencing</a></li><li><a href="../../services/exteriors/" aria-current="page">Exteriors</a></li><li><a href="../../services/construction/">Construction</a></li><li><a href="../../services/">All services</a></li></ul>
@@ -354,7 +342,8 @@
       </div>
     </footer>
     <nav aria-label="Quick contact" class="action-bar">
-      <a href="tel:+14054134923"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="1.8" width="18" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.6 3.6a2 2 0 0 1-.6 2.1L7.8 10.7a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.6.6a2 2 0 0 1 1.2 1.5Z"></path></svg><span>Call Lokal</span></a
+      <a href="tel:+14054134923"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="1.8" width="18" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.6 3.6a2 2 0 0 1-.6 2.1L7.8 10.7a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.6.6a2 2 0 0 1 1.2 1.5Z"></path></svg><span>Call</span></a
+      ><a href="sms:+14054134923">Text</a
       ><a href="../../contact/#estimate">Get an Estimate</a>
     </nav>
     <script defer src="../../script.js"></script>
