@@ -39,8 +39,7 @@
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
       "variants": [
-        "assets/media/about-640.webp",
-        "assets/media/about-hero-780.webp"
+        "assets/media/about-640.webp"
       ]
     },
     "about-hero": {
@@ -61,13 +60,12 @@
       "file": "assets/media/construction.webp",
       "source": "https://www.pexels.com/photo/wooden-house-framing-under-construction-in-texas-33404353/",
       "alt": "Wood framing at a residential construction site in Texas",
-      "page": "index.html, services/construction/index.html, services/index.html",
+      "page": "services/construction/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
       "variants": [
-        "assets/media/construction-640.webp",
-        "assets/media/construction-overview-640.webp"
+        "assets/media/construction-640.webp"
       ]
     },
     "construction-overview": {
@@ -101,7 +99,7 @@
       "file": "assets/media/drainage.webp",
       "source": "https://www.pexels.com/photo/water-drops-in-gutter-20113440/",
       "alt": "Water dripping from the end of a gutter",
-      "page": "index.html, resources/roof-care/index.html, services/gutters/index.html",
+      "page": "services/gutters/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
@@ -151,7 +149,7 @@
       "file": "assets/media/exteriors.webp",
       "source": "https://www.pexels.com/photo/facade-of-a-house-5587932/",
       "alt": "Traditional American house exterior",
-      "page": "index.html, services/exteriors/index.html",
+      "page": "services/exteriors/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
@@ -177,7 +175,7 @@
       "file": "assets/media/fence-overview.webp",
       "source": "https://www.pexels.com/photo/modern-suburban-house-with-spacious-backyard-36777949/",
       "alt": "Fenced backyard behind a suburban house",
-      "page": "Not used",
+      "page": "services/storm-damage/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
@@ -190,7 +188,7 @@
       "file": "assets/media/fence-texture.webp",
       "source": "https://www.pexels.com/photo/close-up-view-of-a-wooden-fence-in-nature-35182397/",
       "alt": "Detail of wooden fence boards",
-      "page": "index.html, services/index.html, services/fencing/index.html",
+      "page": "services/fencing/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
@@ -255,7 +253,7 @@
       "file": "assets/media/gutter-care.webp",
       "source": "https://unsplash.com/photos/a-close-up-of-a-rain-gutter-on-a-roof-ZzZouwiQWV0",
       "alt": "Close view of a residential roof and rain gutter",
-      "page": "services/index.html, services/storm-damage/index.html",
+      "page": "services/storm-damage/index.html",
       "license": "https://unsplash.com/license",
       "license_name": "Unsplash License",
       "transforms": "Resized and converted to WebP",
@@ -282,7 +280,7 @@
       "file": "assets/media/gutters.webp",
       "source": "https://www.pexels.com/photo/rain-gutter-on-a-wall-25907259/",
       "alt": "Downspout mounted on red siding",
-      "page": "services/gutters/index.html, services/index.html",
+      "page": "services/gutters/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
@@ -309,7 +307,7 @@
       "url": "https://videos.pexels.com/video-files/17506765/17506765-uhd_3840_2160_24fps.mp4",
       "file": "assets/media/hero-construction-poster.webp",
       "source": "https://www.pexels.com/video/an-aerial-view-of-a-house-being-built-17506765/",
-      "page": "index.html, services/construction/index.html",
+      "page": "index.html",
       "alt": "Illustrative frame from the construction hero footage",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
@@ -330,7 +328,7 @@
       "url": "https://videos.pexels.com/video-files/17170560/17170560-hd_1920_1080_30fps.mp4",
       "file": "assets/media/hero-exteriors-poster.webp",
       "source": "https://www.pexels.com/video/drone-house-in-the-suburbs-17170560/",
-      "page": "index.html, services/storm-damage/index.html",
+      "page": "index.html",
       "alt": "Illustrative frame from the exteriors hero footage",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
@@ -375,7 +373,7 @@
       "url": "https://videos.pexels.com/video-files/3999403/3999403-hd_1920_1080_24fps.mp4",
       "file": "assets/media/hero-gutters-poster.webp",
       "source": "https://www.pexels.com/video/rain-water-from-the-roof-drained-through-a-downspout-3999403/",
-      "page": "index.html, services/gutters/index.html",
+      "page": "index.html",
       "alt": "Illustrative frame from the gutters hero footage",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
@@ -435,12 +433,51 @@
       "file": "assets/media/roof-hero.webp",
       "source": "https://www.pexels.com/photo/roofer-installing-shingles-on-a-sunny-day-38028508/",
       "alt": "Roofer installing shingles in Texas",
-      "page": "services/roofing/index.html, services/roofing/materials/index.html, services/roofing/repair/index.html, services/roofing/replacement/index.html",
+      "page": "services/roofing/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
       "variants": [
         "assets/media/roof-hero-780.webp"
+      ]
+    },
+    "roof-materials": {
+      "url": "https://images.pexels.com/photos/37677394/pexels-photo-37677394.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/roof-materials.webp",
+      "source": "https://www.pexels.com/photo/professional-roofing-installation-in-allen-texas-37677394/",
+      "alt": "Roofer fitting multi-tone shingles in Allen, Texas",
+      "page": "services/roofing/materials/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/roof-materials-780.webp"
+      ]
+    },
+    "roof-nailing": {
+      "url": "https://images.pexels.com/photos/33404248/pexels-photo-33404248.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/roof-nailing.webp",
+      "source": "https://www.pexels.com/photo/professional-roofer-installing-shingles-on-new-roof-33404248/",
+      "alt": "Roofer fastening shingles with a nail gun",
+      "page": "services/roofing/repair/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/roof-nailing-780.webp"
+      ]
+    },
+    "roof-crew-home": {
+      "url": "https://images.pexels.com/photos/37677476/pexels-photo-37677476.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "file": "assets/media/roof-crew-home.webp",
+      "source": "https://www.pexels.com/photo/workers-renovating-roof-of-brick-house-in-texas-37677476/",
+      "alt": "Roofing crew working on a brick house in Texas",
+      "page": "services/roofing/replacement/index.html",
+      "license": "https://www.pexels.com/license/",
+      "license_name": "Pexels License",
+      "transforms": "Resized and converted to WebP",
+      "variants": [
+        "assets/media/roof-crew-home-780.webp"
       ]
     },
     "roof-motion": {
@@ -458,7 +495,7 @@
       "file": "assets/media/roof-replacement.webp",
       "source": "https://www.pexels.com/photo/historic-home-roof-replacement-in-weatherford-33501308/",
       "alt": "Residential roof replacement in Weatherford",
-      "page": "index.html, services/roofing/index.html, services/roofing/replacement/index.html",
+      "page": "index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
@@ -471,7 +508,7 @@
       "file": "assets/media/roof-service-card.webp",
       "source": "https://www.pexels.com/photo/handyman-putting-roof-tiles-on-roof-9431615/",
       "alt": "Worker installing roofing materials",
-      "page": "index.html, services/index.html, services/roofing/index.html, services/roofing/materials/index.html, services/roofing/repair/index.html",
+      "page": "services/roofing/repair/index.html",
       "license": "https://www.pexels.com/license/",
       "license_name": "Pexels License",
       "transforms": "Resized and converted to WebP",
@@ -503,7 +540,7 @@
       "variants": [
         "assets/media/field-shingles-thumb.webp"
       ],
-      "page": "services/roofing/index.html, services/storm-damage/index.html"
+      "page": "services/storm-damage/index.html"
     },
     "field-puncture": {
       "file": "assets/media/field-puncture.webp",
@@ -529,7 +566,7 @@
       "variants": [
         "assets/media/field-wear-thumb.webp"
       ],
-      "page": "resources/roof-care/index.html, services/storm-damage/index.html"
+      "page": "services/storm-damage/index.html"
     },
     "field-fence-down": {
       "file": "assets/media/field-fence-down.webp",
@@ -542,7 +579,7 @@
       "variants": [
         "assets/media/field-fence-down-thumb.webp"
       ],
-      "page": "services/fencing/index.html, services/storm-damage/index.html"
+      "page": "services/storm-damage/index.html"
     },
     "field-window": {
       "file": "assets/media/field-window.webp",
@@ -582,6 +619,336 @@
         "assets/media/field-fence-hail-thumb.webp"
       ],
       "page": "services/storm-damage/index.html"
+    },
+    "roof-gable": {
+      "url": "https://images.unsplash.com/photo-1590365876016-da05ac533e83?w=1600&q=85&fm=jpg",
+      "file": "assets/media/roof-gable.webp",
+      "source": "https://unsplash.com/photos/a-roof-with-a-triangle-shaped-window-on-top-of-it-TnhkSNZPXd8",
+      "alt": "Asphalt shingle roof with a decorative gable",
+      "creator": "Yucel M",
+      "page": "index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP"
+    },
+    "gutter-soffit": {
+      "url": "https://images.unsplash.com/photo-1524568292009-5c8f3fe5dcc7?w=1600&q=85&fm=jpg",
+      "file": "assets/media/gutter-soffit.webp",
+      "source": "https://unsplash.com/photos/white-pvc-tube-under-blue-sky-uLFLi2fjhQk",
+      "alt": "White gutter and downspout under a soffit",
+      "creator": "Lubomirkin",
+      "page": "index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP"
+    },
+    "fence-rail": {
+      "url": "https://images.unsplash.com/photo-1676268479279-5a7dcf050634?w=1600&q=85&fm=jpg",
+      "file": "assets/media/fence-rail.webp",
+      "source": "https://unsplash.com/photos/a-wooden-fence-with-a-blue-sky-in-the-background-zL1sJUhNeww",
+      "alt": "Wooden privacy fence against a blue sky",
+      "creator": "Victor Awesome Photography",
+      "page": "index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP"
+    },
+    "dormer": {
+      "url": "https://images.unsplash.com/photo-1585968895333-12f7ce1bf1bd?w=1600&q=85&fm=jpg",
+      "file": "assets/media/dormer.webp",
+      "source": "https://unsplash.com/photos/brown-wooden-house-under-white-sky-during-daytime-jlEMgez5Lr4",
+      "alt": "Dormer window with painted lap siding",
+      "creator": "Erik Mclean",
+      "page": "index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP"
+    },
+    "wall-studs": {
+      "url": "https://images.unsplash.com/photo-1603439810849-5e013dc3ce73?w=1600&q=85&fm=jpg",
+      "file": "assets/media/wall-studs.webp",
+      "source": "https://unsplash.com/photos/brown-wooden-frame-under-blue-sky-during-daytime-se4NQY7-zSQ",
+      "alt": "Timber wall studs against a blue sky",
+      "creator": "Barthelemy de Mazenod",
+      "page": "index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP"
+    },
+    "gutter-eave": {
+      "url": "https://images.unsplash.com/photo-1770580836737-88e86a973229?w=1600&q=85&fm=jpg",
+      "file": "assets/media/gutter-eave.webp",
+      "source": "https://unsplash.com/photos/modern-building-exterior-with-clear-blue-sky-1lVHc5aJEgk",
+      "alt": "Gutter and downspout along the eave of a timber-clad house",
+      "creator": "Alexander von Schulz",
+      "page": "index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/gutter-eave-640.webp"
+      ]
+    },
+    "fence-yard": {
+      "url": "https://images.unsplash.com/photo-1792628953670-e9e307fa546d?w=1600&q=85&fm=jpg",
+      "file": "assets/media/fence-yard.webp",
+      "source": "https://unsplash.com/photos/concrete-patio-and-fenced-backyard-3WvOuqnqQ0M",
+      "alt": "Backyard with a concrete patio and wooden privacy fence",
+      "creator": "Josh Lemmon",
+      "page": "index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/fence-yard-640.webp"
+      ]
+    },
+    "siding-blue": {
+      "url": "https://images.unsplash.com/photo-1762374974129-f9266d9c4efc?w=1600&q=85&fm=jpg",
+      "file": "assets/media/siding-blue.webp",
+      "source": "https://unsplash.com/photos/a-large-blue-house-sits-on-a-grassy-hill-HCbB3G1BuOY",
+      "alt": "Blue-gray house with lap siding and white trim",
+      "creator": "Roger Starnes Sr",
+      "page": "index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/siding-blue-640.webp"
+      ]
+    },
+    "roof-trusses": {
+      "url": "https://images.unsplash.com/photo-1676802037786-3697d60497ae?w=1600&q=85&fm=jpg",
+      "file": "assets/media/roof-trusses.webp",
+      "source": "https://unsplash.com/photos/a-house-under-construction-with-wooden-framing-kkdfOe0iRu8",
+      "alt": "Roof trusses on a house under construction",
+      "creator": "Troy Mortier",
+      "page": "index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/roof-trusses-640.webp"
+      ]
+    },
+    "supercell": {
+      "url": "https://images.unsplash.com/photo-1695605117516-5e166e0844ab?w=1600&q=85&fm=jpg",
+      "file": "assets/media/supercell.webp",
+      "source": "https://unsplash.com/photos/a-large-storm-is-coming-down-on-a-highway--B-bUNTtFds",
+      "alt": "Storm cloud and lightning over a rural highway",
+      "creator": "Greg Johnson",
+      "page": "services/index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/supercell-780.webp"
+      ]
+    },
+    "roof-aerial": {
+      "url": "https://images.unsplash.com/photo-1755114203680-d39d95efa82c?w=1600&q=85&fm=jpg",
+      "file": "assets/media/roof-aerial.webp",
+      "source": "https://unsplash.com/photos/aerial-view-of-a-suburban-house-with-a-grey-roof--uvuU43FAwQ",
+      "alt": "Asphalt shingle roof seen from above",
+      "creator": "Paragon Exterior",
+      "page": "services/index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/roof-aerial-640.webp"
+      ]
+    },
+    "gutter-rain": {
+      "url": "https://images.unsplash.com/photo-1774288477361-8c87bc349cfe?w=1600&q=85&fm=jpg",
+      "file": "assets/media/gutter-rain.webp",
+      "source": "https://unsplash.com/photos/rain-falling-on-a-house-with-blooming-trees-fKUCSDnAJuE",
+      "alt": "Rain falling on a shingle roof, gutter and porch",
+      "creator": "Koushalya Karthikeyan",
+      "page": "services/index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/gutter-rain-640.webp"
+      ]
+    },
+    "fence-corner": {
+      "url": "https://images.unsplash.com/photo-1691821331552-ab4f12500a24?w=1600&q=85&fm=jpg",
+      "file": "assets/media/fence-corner.webp",
+      "source": "https://unsplash.com/photos/a-house-with-a-wooden-fence-in-front-of-it-JLdl9Bq8eGU",
+      "alt": "Wooden fence around the front yard of a house",
+      "creator": "Jacob Walsh",
+      "page": "services/index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/fence-corner-640.webp"
+      ]
+    },
+    "roof-tearoff": {
+      "url": "https://images.unsplash.com/photo-1633759593085-1eaeb724fc88?w=1600&q=85&fm=jpg",
+      "file": "assets/media/roof-tearoff.webp",
+      "source": "https://unsplash.com/photos/person-removing-shingles-from-roof-GXITWKvgm-k",
+      "alt": "Roofer prying up old asphalt shingles",
+      "creator": "Zohair Mirza",
+      "page": "services/roofing/index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/roof-tearoff-640.webp"
+      ]
+    },
+    "roof-stripped": {
+      "url": "https://images.unsplash.com/photo-1632759145351-1d592919f522?w=1600&q=85&fm=jpg",
+      "file": "assets/media/roof-stripped.webp",
+      "source": "https://unsplash.com/photos/a-man-standing-on-the-roof-of-a-house--1l0iZaM8ms",
+      "alt": "Roofer standing on a partly stripped roof",
+      "creator": "Zohair Mirza",
+      "page": "services/roofing/index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/roof-stripped-640.webp"
+      ]
+    },
+    "tree-down": {
+      "url": "https://images.unsplash.com/photo-1645466996104-22f4b160331b?w=1600&q=85&fm=jpg",
+      "file": "assets/media/tree-down.webp",
+      "source": "https://unsplash.com/photos/a-large-tree-that-has-fallen-over-in-a-yard-KA93LuTHhpI",
+      "alt": "Uprooted tree lying beside a building",
+      "creator": "Marek Studzinski",
+      "page": "services/roofing/index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/tree-down-640.webp"
+      ]
+    },
+    "attic-framing": {
+      "url": "https://images.unsplash.com/photo-1625600103040-09090621f75b?w=1600&q=85&fm=jpg",
+      "file": "assets/media/attic-framing.webp",
+      "source": "https://unsplash.com/photos/brown-wooden-ceiling-with-white-ceiling-A2FT1tiA1E4",
+      "alt": "Open attic framing under a new roof",
+      "creator": "Rosemary Media",
+      "page": "services/roofing/materials/index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/attic-framing-780.webp"
+      ]
+    },
+    "shingle-bundles": {
+      "url": "https://images.unsplash.com/photo-1643225523483-e2c434191bba?w=1600&q=85&fm=jpg",
+      "file": "assets/media/shingle-bundles.webp",
+      "source": "https://unsplash.com/photos/person-carrying-shingles-on-roof-4XMHsy4Rvi8",
+      "alt": "Roofer carrying a bundle of shingles across a roof",
+      "creator": "Zohair Mirza",
+      "page": "services/roofing/replacement/index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/shingle-bundles-780.webp"
+      ]
+    },
+    "gutter-metal": {
+      "url": "https://images.unsplash.com/photo-1677945451878-de79f98149c9?w=1600&q=85&fm=jpg",
+      "file": "assets/media/gutter-metal.webp",
+      "source": "https://unsplash.com/photos/a-close-up-view-of-a-metal-gutter-ccJ_tLTYvpE",
+      "alt": "Close view of a metal gutter",
+      "creator": "Ian Talmacs",
+      "page": "services/gutters/index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/gutter-metal-780.webp"
+      ]
+    },
+    "fence-gate": {
+      "url": "https://images.unsplash.com/photo-1769831190663-95fe8454d8c9?w=1600&q=85&fm=jpg",
+      "file": "assets/media/fence-gate.webp",
+      "source": "https://unsplash.com/photos/wooden-fence-with-a-gate-on-a-sunny-day-EE2R5Mh9Dro",
+      "alt": "Wooden privacy fence with a gate and lattice top",
+      "creator": "QY Liu",
+      "page": "services/fencing/index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/fence-gate-780.webp"
+      ]
+    },
+    "framed-interior": {
+      "url": "https://images.unsplash.com/photo-1656733911001-16912b79d2bf?w=1600&q=85&fm=jpg",
+      "file": "assets/media/framed-interior.webp",
+      "source": "https://unsplash.com/photos/a-room-with-a-wood-floor-and-a-bench-17nDFVkBYK0",
+      "alt": "Framed interior of a house under construction",
+      "creator": "Samuel Cruz",
+      "page": "services/construction/index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/framed-interior-780.webp"
+      ]
+    },
+    "gutter-moss": {
+      "url": "https://images.unsplash.com/photo-1744044155829-610dded4cead?w=1600&q=85&fm=jpg",
+      "file": "assets/media/gutter-moss.webp",
+      "source": "https://unsplash.com/photos/dirty-gutters-and-roof-against-a-blue-sky-kBc9SXXjezA",
+      "alt": "Dirty gutter with moss growing above it",
+      "creator": "Aleksi Partanen",
+      "page": "resources/roof-care/index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/gutter-moss-780.webp"
+      ]
+    },
+    "gutter-leaves": {
+      "url": "https://images.unsplash.com/photo-1790943934880-1c87bf0e348f?w=1600&q=85&fm=jpg",
+      "file": "assets/media/gutter-leaves.webp",
+      "source": "https://unsplash.com/photos/black-gutter-with-leaves-on-stone-BEUC6wezs8U",
+      "alt": "Gutter filled with fallen leaves",
+      "creator": "MChe Lee",
+      "page": "resources/roof-care/index.html",
+      "license": "https://unsplash.com/license",
+      "license_name": "Unsplash License",
+      "license_checked": "2026-12-16, on the source page",
+      "transforms": "Cropped to 3:2, resized and converted to WebP",
+      "variants": [
+        "assets/media/gutter-leaves-780.webp"
+      ]
     }
   }
 }

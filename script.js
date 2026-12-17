@@ -786,7 +786,13 @@ function setupEntrances() {
       observer.observe(element);
     });
   };
-  enter("[data-wipe], [data-enter]", "0px 0px -48px 0px");
+  enter("[data-wipe]:not(.pitch), [data-enter]", "0px 0px -48px 0px");
+  // Like the page heroes, an angled photograph starts once its roofline and main area are in view.
+  const pitch = document.querySelector(".pitch[data-wipe]");
+  if (pitch) {
+    const needed = Math.min(pitch.offsetWidth, pitch.offsetHeight) / innerHeight;
+    enter(".pitch[data-wipe]", `0px 0px -${Math.round(Math.min(needed, 0.8) * 100)}% 0px`);
+  }
   // The drawings need to be well in view before they start.
   enter("[data-stage]", "0px 0px -24% 0px");
 }

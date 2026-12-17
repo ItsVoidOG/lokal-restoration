@@ -149,7 +149,7 @@ def footer(prefix, current):
           <a aria-label="Lokal Restoration home" class="brand" href="{home}"
             ><img alt="Lokal Restoration" height="693" src="{prefix}assets/lokal-logo-inverse.svg" width="1400"
           /></a>
-          <p>Storm damage restoration, roofing and exterior work from Mustang, Oklahoma. Call or <a href="{SMS_LINK}">text</a> for a no-cost storm assessment.</p>
+          <p>Storm damage restoration, roofing and exterior work from Mustang, Oklahoma. Call or <a href="{SMS_LINK}">text</a> for a no-cost inspection, assessment or estimate.</p>
           <a class="footer-phone" href="{PHONE_LINK}">{PHONE}</a>
           <a href="mailto:{EMAIL}">{EMAIL}</a>
         </div>
