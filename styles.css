@@ -1217,6 +1217,12 @@ button.part-row { cursor: pointer; }
   }
   .pitch:not(.pre) > img, .is-panorama .hero-photo img { animation: wipe 900ms var(--ease) both; }
   .pitch:not(.pre)::before { animation: draw 800ms 250ms var(--ease) both; }
+  /* Beside the copy the homepage photograph is much taller than a page hero and starts partly
+     below the fold, so it takes longer to pass at the same apparent speed. The roofline keeps pace. */
+  @media (min-width: 801px) {
+    .roof-lead .pitch:not(.pre) > img { animation-duration: 1300ms; }
+    .roof-lead .pitch:not(.pre)::before { animation-duration: 1155ms; animation-delay: 360ms; }
+  }
   [data-wipe]:not(.pitch) > img { transition: --wipe 820ms var(--ease); }
   [data-wipe].pre > img { --wipe: 0%; }
   .pitch.pre::before { transform: rotate(-30deg) scaleX(0); }
